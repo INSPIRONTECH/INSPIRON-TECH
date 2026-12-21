@@ -26,7 +26,7 @@ const COPY = {
     btnReset: 'Reset Defaults',
     pre1: 'Emerging (18 Ponds · ৳ 3.5 Cr Feed)',
     pre2: 'Mid-Scale (40 Ponds · ৳ 10 Cr Feed)',
-    pre3: 'Enterprise (66 Cohorts · ৳ 22.2 Cr)',
+    pre3: 'Enterprise (75 Cohorts · ৳ 20 Cr Feed)',
     lblPonds: 'Active Pond Cohorts / Batches',
     hintPonds: 'Includes nursery and grow-out pond cycles across all farm sites.',
     lblFeed: 'Annual Feed Expenditure (BDT)',
@@ -78,7 +78,7 @@ const COPY = {
     btnReset: 'ডিফল্ট রিসেট',
     pre1: 'মাঝারি (১৮ পুকুর · ৳ ৩.৫ কোটি ফিড)',
     pre2: 'বৃহৎ (৪০ পুকুর · ৳ ১০ কোটি ফিড)',
-    pre3: 'এন্টারপ্রাইজ (৬৬ ব্যাচ · ৳ ২২.২ কোটি)',
+    pre3: 'এন্টারপ্রাইজ (৭৫ ব্যাচ · ৳ ২০ কোটি ফিড)',
     lblPonds: 'সক্রিয় পুকুর ব্যাচ / কোহর্ট সংখ্যা',
     hintPonds: 'নার্সারি এবং গ্রো-আউট পুকুরের সকল সক্রিয় ব্যাচ অন্তর্ভুক্ত।',
     lblFeed: 'বার্ষিক মাছের খাদ্য (ফিড) ব্যয় (টাকা)',
@@ -270,7 +270,7 @@ export default function FcrDiagnosticConsole() {
             {[
               { label: d.pre1, args: [18, 350, 1.72, 1.32] as const },
               { label: d.pre2, args: [40, 1000, 1.68, 1.30] as const },
-              { label: d.pre3, args: [66, 2220, 1.65, 1.26] as const },
+              { label: d.pre3, args: [75, 2000, 1.68, 1.28] as const },
             ].map((p) => (
               <button
                 key={p.label}
