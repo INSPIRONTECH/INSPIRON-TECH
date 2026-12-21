@@ -107,7 +107,6 @@ const credentials = [
     {
         label: 'Full Advisor Profile',
         sublabel: 'Visible after free Manager.io sign-up',
-        // TODO: Update with full UUID from user
         link: 'https://www.manager.io/advisors/profile?username=7478b418-50b1-70e2-549b-3a506372d7c0',
         linkText: 'View Profile ↗',
     },
@@ -172,7 +171,7 @@ export default function AboutPage() {
                     <div className="flex flex-wrap gap-6 mt-10 text-sm text-gray-500">
                         <span className="flex items-center gap-2">
                             <MapPin size={14} className="text-electric-cyan" />
-                            Motijheel, Dhaka 1217, Bangladesh
+                            64-68, Eastern Kamalapur Complex, North Kamalapur, Dhaka 1217, Bangladesh
                         </span>
                         <span className="flex items-center gap-2">
                             <Calendar size={14} className="text-action-gold" />
@@ -331,11 +330,6 @@ export default function AboutPage() {
                                     )}
 
                                     {/* HEALTHCARE INSPIRON LIS — Origin to Product Callout */}
-                                    {/*
-                                     * Opus doctrine: "HEALTHCARE INSPIRON starts with a LIS
-                                     * and is being built into Bangladesh's connected diagnostic platform."
-                                     * Honest framing: LIS is live. Ecosystem is the direction. No overclaims.
-                                     */}
                                     {index === 2 && (
                                         <div className="mb-6 p-5 rounded-[20px] border" style={{ background: 'rgba(45,212,191,0.04)', borderColor: 'rgba(45,212,191,0.18)' }}>
                                             <p className="text-[10px] font-black uppercase tracking-widest mb-2" style={{ color: '#2DD4BF' }}>

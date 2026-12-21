@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import { RefinedIcon } from '@/components/Branding/RefinedLogo';
+import { RefinedIcon, RefinedLogo } from '@/components/Branding/RefinedLogo';
 import {
     Scale, Layout, Monitor, Users, Activity, Settings, RefreshCcw,
     Maximize2, Smartphone, BadgeCheck, Download, Sun, Moon, Grid, ShieldCheck,
@@ -81,7 +81,8 @@ type ActiveMode =
     | 'upwork-hero' | 'upwork-before-after' | 'upwork-process' | 'upwork-pricing'
     | 'forum-header' | 'forum-card'
     | 'logo-square' | 'logo-round' | 'logo-custom' | 'logo-svg'
-    | 'hi-facebook-cover' | 'hi-profile' | 'hi-post-feature' | 'hi-post-bilingual';
+    | 'hi-facebook-cover' | 'hi-profile' | 'hi-post-feature' | 'hi-post-bilingual'
+    | 'aquaos-linkedin' | 'aquaos-fb-bilingual' | 'aquaos-wa-card';
 
 
 const PLATFORMS = [
@@ -120,6 +121,10 @@ const PLATFORMS = [
     // Manager.io Forum
     { id: 'forum-header', icon: Layout, label: 'Forum Header', canvas: '1110×300' },
     { id: 'forum-card', icon: Users, label: 'Forum Card', canvas: '590×300' },
+    // AquaOS V 6.0
+    { id: 'aquaos-linkedin',     icon: Activity,   label: 'AquaOS LI',    canvas: '1080×1350' },
+    { id: 'aquaos-fb-bilingual', icon: Monitor,    label: 'AquaOS FB BN', canvas: '1080×1350' },
+    { id: 'aquaos-wa-card',      icon: Smartphone, label: 'AquaOS WA',    canvas: '1080×1350' },
     // Healthcare Inspiron
     { id: 'hi-facebook-cover', icon: Monitor, label: 'HI FB Cover', canvas: '820×312' },
     { id: 'hi-profile',        icon: Users,   label: 'HI Profile',  canvas: '800×800' },
@@ -163,6 +168,10 @@ const NAV_GROUPS = [
         modes: ['forum-header', 'forum-card'],
     },
     {
+        id: 'aquaos', label: 'AquaOS V6', dot: '#00D2FF',
+        modes: ['aquaos-linkedin', 'aquaos-fb-bilingual', 'aquaos-wa-card'],
+    },
+    {
         id: 'healthcare-inspiron', label: 'Healthcare', dot: '#2DD4BF',
         modes: ['hi-facebook-cover', 'hi-profile', 'hi-post-feature', 'hi-post-bilingual'],
     },
@@ -203,6 +212,9 @@ const MODE_SCALES: Record<ActiveMode, number> = {
     'hi-profile':        0.8,
     'hi-post-feature':   0.4,
     'hi-post-bilingual': 0.4,
+    'aquaos-linkedin':     0.38,
+    'aquaos-fb-bilingual': 0.38,
+    'aquaos-wa-card':      0.38,
     'logo-square': 0.8,
     'logo-round':  0.8,
     'logo-custom': 0.7,
@@ -364,6 +376,55 @@ export default function SocialAssetsPage() {
         website: 'inspiron.tech',
     });
 
+    const [exportError, setExportError] = useState<string | null>(null);
+    const [aquaosData, setAquaosData] = useState({
+        badge: 'AQUAOS V 6.0 · LIVE IN PRODUCTION',
+        enHeadline: "I Don't Install Software. I Architect Logic.",
+        enSub: '66 pond cohorts · 2,136.2 MT live harvest · 308.68 MT Account 5099 balanced IN == OUT (Δ 0.0 kg).',
+        bdHeadline: 'পুকুর শুকানোর অপেক্ষা নয় — দুই জালের মাঝেই ধরুন খাদ্যের আসল হিসাব!',
+        bdSub: '৫-ক্যাটাগরি KG/Dec লোড, ১-ক্লিক 🐟 TILAPIA A4 প্রিন্ট, BIO-03 মর্টালিটি ও পুকুর-ফার্স্ট ভাউচার।',
+        stat1Val: '66',
+        stat1Lbl: 'Pond Cohorts',
+        stat2Val: '2,136.2 MT',
+        stat2Lbl: 'Live Harvest',
+        stat3Val: 'Δ 0.0 kg',
+        stat3Lbl: '5099 Balance',
+        permissionNote: 'Real-time operational data from Nobin Agro Farm (Gazipur), published with MD Mr. S M Ehsanul Hoque Nobin permission (P&L, capital & banking withheld).',
+        aiNote: 'Architected with Google #Gemini & Anthropic #Claude Frontier Models · 100% deterministic ledger runtime.',
+        cta: 'inspiron.tech/aquaos · WA +880 1719-300849',
+    });
+
+    const AQUAOS_PRESETS = [
+        {
+            id: 'logic',
+            label: 'Theory vs Logic',
+            enHeadline: 'Theory is Free. Logic is Expensive.',
+            enSub: 'Template ERPs count boxes. AquaOS V 6.0 compiles biological mass conservation inside double-entry accounting.',
+            bdHeadline: 'সবাই টেমপ্লেট সফটওয়্যার দেয় — আমরা লাইভ লজিক আর্কিটেক্ট করি।',
+        },
+        {
+            id: 'interval',
+            label: '2-Harvest eFCR',
+            enHeadline: 'Stop Waiting 8 Months for Feed Waste.',
+            enSub: 'Two-Harvest Interval Analyzer computes Partial / Avg / Final eFCR & ADG mid-cycle across 66 cohorts.',
+            bdHeadline: 'পুকুর শুকানোর অপেক্ষা নয় — দুই জালের মাঝেই ধরুন খাদ্যের আসল হিসাব!',
+        },
+        {
+            id: 'tilapia',
+            label: 'Tilapia A4 Print',
+            enHeadline: '1-Click Tilapia Load & Yield Sheet.',
+            enSub: '1,725.15 MT live Tilapia (753g ABW) across 41 cohorts — zero horizontal scroll, print-ready A4 landscape.',
+            bdHeadline: 'অ্যাকাউন্ট্যান্ট নয়, মালিকের জন্য — ১ ক্লিকে 🐟 TILAPIA A4 প্রিন্ট রিপোর্ট!',
+        },
+        {
+            id: 'pondhero',
+            label: 'Pond Hero Box',
+            enHeadline: 'On a Fish Farm, The Pond Is The Customer.',
+            enSub: 'AquaOS A1–A10 vouchers promote POND_CODE + Farm Site as PRIMARY ID across dawn chalans & receipts.',
+            bdHeadline: 'রশিদে "Retail Sales" দেখে কী লাভ? প্রথম নজরেই দেখুন কোন পুকুরের মাছ!',
+        },
+    ];
+
     const [hiData, setHiData] = useState({
         // Cover
         badge: "Bangladesh's Most Advanced Lab System",
@@ -503,7 +564,8 @@ export default function SocialAssetsPage() {
             link.href = finalCanvas.toDataURL(isJpg ? 'image/jpeg' : 'image/png', isJpg ? 0.95 : 1.0);
             link.click();
         } catch {
-            alert('Export failed — ensure html2canvas is installed: npm i html2canvas');
+            setExportError('Export failed — ensure html2canvas is available in this build.');
+            setTimeout(() => setExportError(null), 5000);
         } finally {
             safeZones.forEach(el => (el as HTMLElement).style.display = '');
             setIsExporting(false);
@@ -512,7 +574,7 @@ export default function SocialAssetsPage() {
 
 
     return (
-        <div className="min-h-screen bg-deep-navy-black text-institutional-white font-institutional selection:bg-electric-cyan selection:text-black flex flex-col overflow-hidden">
+        <div className="min-h-screen lg:h-screen bg-deep-navy-black text-institutional-white font-institutional selection:bg-electric-cyan selection:text-black flex flex-col overflow-hidden">
 
             {/* ─── HUD ───────────────────────────────────────────────────── */}
             <nav className="sticky top-0 z-50 bg-deep-navy-black/90 backdrop-blur-md border-b border-white/10 shrink-0">
@@ -583,7 +645,7 @@ export default function SocialAssetsPage() {
 
             {/* ─── MAIN THEATER ──────────────────────────────────────────── */}
             {/* FIX 5: min-w-0 on main prevents flex children from overflowing */}
-            <main className="flex-1 flex flex-col lg:flex-row lg:h-[calc(100vh-96px)] lg:overflow-hidden min-w-0">
+            <main className="flex-1 flex flex-col lg:flex-row lg:min-h-0 lg:overflow-hidden min-w-0">
 
                 {/* ─── CONTROLS ──────────────────────────────────────────── */}
                 <aside className="w-full max-h-[50vh] lg:max-h-none lg:w-[420px] bg-deep-navy-black border-r border-white/10 overflow-y-auto custom-scrollbar flex flex-col shrink-0 z-10">
@@ -832,6 +894,44 @@ export default function SocialAssetsPage() {
                                     &gt;&gt; Manager.io Forum profile header: 1110×300<br/>
                                     &gt;&gt; User card background: 590×300
                                 </div>
+                            </div>
+                        )}
+
+                        {/* AQUAOS V 6.0 CONTROLS */}
+                        {activeMode.startsWith('aquaos-') && (
+                            <div suppressHydrationWarning className="space-y-5 animate-in fade-in slide-in-from-left-4 duration-300 px-6 pb-4">
+                                <div className="p-3 bg-electric-cyan/10 border border-electric-cyan/30 rounded text-[10px] text-electric-cyan font-mono uppercase tracking-widest">
+                                    MODE: AQUAOS V 6.0 — {activeMode.replace('aquaos-', '').toUpperCase()}
+                                </div>
+                                <div className="grid grid-cols-2 gap-2">
+                                    {AQUAOS_PRESETS.map(p => (
+                                        <button
+                                            key={p.id}
+                                            onClick={() => setAquaosData(prev => ({
+                                                ...prev,
+                                                enHeadline: p.enHeadline,
+                                                enSub: p.enSub,
+                                                bdHeadline: p.bdHeadline,
+                                            }))}
+                                            className="text-left px-3 py-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-action-gold/40 rounded text-[10px] text-gray-300 transition truncate"
+                                        >
+                                            {p.label}
+                                        </button>
+                                    ))}
+                                </div>
+                                <InstitutionalInput label="Badge" value={aquaosData.badge} onChange={v => setAquaosData({ ...aquaosData, badge: v })} />
+                                <InstitutionalTextArea label="EN Headline" value={aquaosData.enHeadline} onChange={v => setAquaosData({ ...aquaosData, enHeadline: v })} rows={2} />
+                                <InstitutionalTextArea label="EN Subtext" value={aquaosData.enSub} onChange={v => setAquaosData({ ...aquaosData, enSub: v })} rows={2} />
+                                <InstitutionalTextArea label="বাংলা হেডলাইন" value={aquaosData.bdHeadline} onChange={v => setAquaosData({ ...aquaosData, bdHeadline: v })} rows={2} />
+                                <InstitutionalTextArea label="বাংলা বিবরণ" value={aquaosData.bdSub} onChange={v => setAquaosData({ ...aquaosData, bdSub: v })} rows={2} />
+                                <div className="grid grid-cols-3 gap-2">
+                                    <InstitutionalInput label="Stat 1" value={aquaosData.stat1Val} onChange={v => setAquaosData({ ...aquaosData, stat1Val: v })} />
+                                    <InstitutionalInput label="Stat 2" value={aquaosData.stat2Val} onChange={v => setAquaosData({ ...aquaosData, stat2Val: v })} />
+                                    <InstitutionalInput label="Stat 3" value={aquaosData.stat3Val} onChange={v => setAquaosData({ ...aquaosData, stat3Val: v })} />
+                                </div>
+                                <InstitutionalTextArea label="Permission Disclosure" value={aquaosData.permissionNote} onChange={v => setAquaosData({ ...aquaosData, permissionNote: v })} rows={2} />
+                                <InstitutionalInput label="AI Attribution" value={aquaosData.aiNote} onChange={v => setAquaosData({ ...aquaosData, aiNote: v })} />
+                                <InstitutionalInput label="CTA" value={aquaosData.cta} onChange={v => setAquaosData({ ...aquaosData, cta: v })} />
                             </div>
                         )}
 
@@ -1615,6 +1715,104 @@ export default function SocialAssetsPage() {
                             </div>
                         )}
 
+                        {/* AQUAOS V 6.0 — LINKEDIN / FACEBOOK BILINGUAL / WHATSAPP (1080 × 1350) */}
+                        {(activeMode === 'aquaos-linkedin' || activeMode === 'aquaos-fb-bilingual' || activeMode === 'aquaos-wa-card') && (
+                            <div
+                                style={{ width: `${Math.round(1080 * scale)}px`, height: `${Math.round(1350 * scale) + 28}px` }}
+                                className="relative flex-shrink-0"
+                            >
+                                <div
+                                    style={{ transform: `scale(${scale})`, transformOrigin: 'top left' }}
+                                    className="transition-transform duration-200 ease-out shadow-2xl w-[1080px]"
+                                >
+                                    <div data-export-canvas className="w-[1080px] h-[1350px] bg-[#010409] relative overflow-hidden flex flex-col justify-between p-16 border border-electric-cyan/25 font-institutional">
+                                    <div className="absolute inset-0 pointer-events-none"
+                                        style={{ backgroundImage: 'linear-gradient(rgba(0,210,255,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(0,210,255,0.045) 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
+                                    <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#00D2FF] via-[#00D2FF] to-[#FFD700]" />
+
+                                    {/* Header */}
+                                    <div className="relative z-10 flex items-center justify-between pt-2">
+                                        <RefinedLogo size={44} />
+                                        <div className="px-5 py-2 rounded-full border border-[#FFD700]/40 bg-[#FFD700]/10 text-[#FFD700] text-[14px] font-black uppercase tracking-[0.18em]">
+                                            {activeMode === 'aquaos-linkedin' ? 'LINKEDIN PROOF' : activeMode === 'aquaos-fb-bilingual' ? 'বাংলা + EN' : 'WHATSAPP BRIEF'}
+                                        </div>
+                                    </div>
+
+                                    {/* Body */}
+                                    <div className="relative z-10 space-y-8 my-auto py-8">
+                                        <div className="inline-flex items-center gap-3 px-5 py-2 rounded-full border border-[#00D2FF]/35 bg-[#00D2FF]/10 text-[#00D2FF] text-[15px] font-bold uppercase tracking-[0.16em]">
+                                            <span className="w-2.5 h-2.5 rounded-full bg-[#00D2FF]" />
+                                            {aquaosData.badge}
+                                        </div>
+
+                                        {activeMode === 'aquaos-fb-bilingual' ? (
+                                            <div className="space-y-6">
+                                                <div className="text-[52px] font-bold text-white leading-[1.28]" style={{ fontFamily: "'Li Ador Noirrit', sans-serif" }}>
+                                                    {aquaosData.bdHeadline}
+                                                </div>
+                                                <div className="text-[28px] text-[#00D2FF] leading-[1.4]" style={{ fontFamily: "'Li Ador Noirrit', sans-serif" }}>
+                                                    {aquaosData.bdSub}
+                                                </div>
+                                                <div className="pt-4 border-t border-white/15 text-[24px] font-medium text-white/80">
+                                                    {aquaosData.enHeadline}
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <div className="space-y-6">
+                                                <div className="text-[64px] font-black text-white leading-[1.06] tracking-tight">
+                                                    {aquaosData.enHeadline}
+                                                </div>
+                                                <div className="text-[27px] font-light text-gray-300 leading-[1.45]">
+                                                    {aquaosData.enSub}
+                                                </div>
+                                                {activeMode === 'aquaos-wa-card' && (
+                                                    <div className="pt-4 border-t border-white/15 text-[30px] font-bold text-[#FFD700]" style={{ fontFamily: "'Li Ador Noirrit', sans-serif" }}>
+                                                        {aquaosData.bdHeadline}
+                                                    </div>
+                                                )}
+                                            </div>
+                                        )}
+
+                                        {/* Telemetry Trio */}
+                                        <div className="grid grid-cols-3 gap-5 pt-4">
+                                            {[
+                                                { v: aquaosData.stat1Val, l: aquaosData.stat1Lbl, c: '#00D2FF' },
+                                                { v: aquaosData.stat2Val, l: aquaosData.stat2Lbl, c: '#FFD700' },
+                                                { v: aquaosData.stat3Val, l: aquaosData.stat3Lbl, c: '#FFFFFF' },
+                                            ].map((st) => (
+                                                <div key={st.l} className="rounded-2xl border border-white/15 bg-[#0D1117] p-6">
+                                                    <div className="text-[42px] font-black leading-none whitespace-nowrap" style={{ color: st.c, fontVariantNumeric: 'tabular-nums' }}>{st.v}</div>
+                                                    <div className="text-[14px] font-bold uppercase tracking-[0.14em] text-gray-400 mt-3">{st.l}</div>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+
+                                    {/* Footer Disclosure + AI Attribution */}
+                                    <div className="relative z-10 space-y-4 pt-6 border-t border-white/15">
+                                        <div className="text-[16px] text-gray-300 leading-snug">
+                                            {aquaosData.permissionNote}
+                                        </div>
+                                        <div className="text-[15px] font-bold text-[#00D2FF]">
+                                            {aquaosData.aiNote}
+                                        </div>
+                                        <div className="flex items-center justify-between pt-3">
+                                            <div className="text-[18px] font-black text-[#FFD700] tracking-wider uppercase">
+                                                MD ABU HASAN · INSPIRON TECH
+                                            </div>
+                                            <div className="text-[17px] font-mono text-white/80">
+                                                {aquaosData.cta}
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                    <div className="mt-2 text-center text-xs text-gray-500 font-mono opacity-50">
+                                        1080 × 1350 PX // {activeMode.toUpperCase().replace(/-/g, '_')}
+                                    </div>
+                                </div>
+                            </div>
+                        )}
+
                         {/* HI POST — FEATURE (1080 × 1080) */}
                         {activeMode === 'hi-post-feature' && (
                             <div style={{ transform: `scale(${scale})` }} className="transition-transform duration-200 ease-out shadow-2xl origin-center flex-shrink-0 w-fit">
@@ -1768,7 +1966,13 @@ export default function SocialAssetsPage() {
                         )}
 
                         {/* Export Hint */}
-                        <div className="absolute bottom-6 flex items-center gap-4">
+                        <div className="absolute bottom-6 flex flex-col items-center gap-2">
+                            {exportError && (
+                                <div className="px-4 py-1.5 rounded-lg bg-[#2A1500] border border-[#F87171]/50 text-[#F87171] text-[10px] font-mono">
+                                    {exportError}
+                                </div>
+                            )}
+                            <div className="flex items-center gap-4">
                             <button
                                 onClick={handleExport}
                                 disabled={isExporting}
@@ -1787,6 +1991,7 @@ export default function SocialAssetsPage() {
                                 <span>{exportConfig.variant}</span>
                                 <span>·</span>
                                 <span>{exportConfig.scale}×</span>
+                            </div>
                             </div>
                         </div>
                     </div>

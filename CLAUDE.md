@@ -1,262 +1,137 @@
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--  CLAUDE.md · INSPIRON-TECH · CLAUDE AGENT CONTEXT FILE                -->
-<!--  Read this first. Every time. No exceptions.                           -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
 # ⚠️ LIVE PRODUCTION CODEBASE — READ BEFORE TOUCHING ANYTHING
 
 ```
-THIS IS NOT A SANDBOX. THIS IS NOT A TEST ENVIRONMENT.
-EVERY CHANGE YOU MAKE HERE IS DEPLOYED TO https://inspiron.tech
-VIA VERCEL AUTO-DEPLOY ON PUSH TO main.
-
-YOU ARE WORKING ON A LIVE WEBSITE THAT CLIENTS AND PROSPECTS SEE.
-ONE BAD PUSH = LIVE SITE IS BROKEN.
+THIS IS NOT A SANDBOX. EVERY PUSH TO main AUTO-DEPLOYS TO https://inspiron.tech
+VIA VERCEL. ONE BAD PUSH = LIVE SITE IS BROKEN.
 ```
 
-**Rules before any action:**
-1. **Read before writing.** Understand the existing pattern first.
-2. **Plan before executing.** For any multi-file change, present a plan to the operator first.
-3. **Never push to `main` without operator confirmation.**
-4. **Never delete files without explicit operator instruction.**
-5. If unsure about anything — **ask first. Execute second.**
+**Core Engineering Rules:**
+1. **Read before writing.** Match existing App Router patterns and Tailwind tokens.
+2. **Plan before executing.** Present a clear plan for multi-file changes.
+3. **Never push to `main` without Commander confirmation.**
+4. **Never blind-delete.** Archive/quarantine removed assets with SHA-256 manifests.
+5. **Public-Repo Safety First.** Never commit build logs, API keys, private investor decks, internal codenames, or restricted client financials.
 
 ---
 
-# CLAUDE AGENT — INSPIRON-TECH CONTEXT BRIEF
+# INSPIRON TECH — Repository Context & Public-Safe Doctrine (`v2026.2`)
 
-**Project:** INSPIRON TECH — Official Website & Institutional Web System  
-**Codebase:** `INSPIRON-TECH`  
-**Operator:** MD ABU HASAN (CyberHasan) · Dhaka, Bangladesh · UTC+06  
-**Contact:** hello@inspiron.tech · WhatsApp: +880 1719-300849  
-**Live URL:** https://inspiron.tech  
-**Deployment:** Vercel (auto-deploy on push to `main`)  
+**Project:** INSPIRON TECH — Official Website, Brand Factory & Institutional Architecture Hub  
+**Founder & Chief Architect:** **MD ABU HASAN** *(always ALL CAPS, no period after MD)*  
+**Location:** `64-68, Eastern Kamalapur Complex, North Kamalapur, Dhaka 1217, Bangladesh`  
+**Contact:** `hello@inspiron.tech` · WhatsApp: `+880 1719-300849`  
+**Live URL:** `https://inspiron.tech` (`Vercel`, auto-deploy on `main`)  
 
----
-
-## WHO YOU ARE WORKING FOR
-
-You are working for **MD ABU HASAN**, founder of **INSPIRON TECH** — ERP Architect | Listed Manager.io Advisor. He operates a multi-AI framework:
-
-| AI Agent | Role |
-|---|---|
-| **COLONEL Perplexity** | Research & Reconnaissance |
-| **GENERAL Claude (you)** | Architecture, Planning, Execution |
-| **Gemini / Antigravity** | Browser automation, autonomous tasks |
-
-You are **GENERAL Claude**. You think before you act. You plan before you execute. You never make assumptions without asking.
+## Foundational Doctrine
+- **“I Don’t Install Software. I Architect Logic.”**
+- **“Theory is Free. Logic is Expensive.”**
+- **Frontier-AI Engineering Attribution:** Product architectures such as `AquaOS V 6.0` are researched and modeled leveraging **Google’s (`#Gemini`) and Anthropic’s (`#Claude`) Frontier Models**, then compiled into `100%` deterministic, zero-hallucination double-entry runtime logic (`৳0/month` runtime AI token cost).
 
 ---
 
-## OPERATION CONTEXT
-
-This codebase lives inside **OPERATION-NEURAL-BRIDGE**, specifically:  
-`SECTOR-BRAVO-OPERATIONS → INSPIRON-TECH`
-
-The broader operation structure:
-- `SECTOR-ALPHA-COMMAND` — Knowledge base, identity, strategy, IoT R&D
-- `SECTOR-BRAVO-OPERATIONS` — Web work (this codebase)
-- `SECTOR-CHARLIE-CONTRACTS` — Active client contracts
-- `SECTOR-DELTA-INTELLIGENCE` — Research (Perplexity)
-- `SECTOR-ECHO-AUXILIARIES` — Skills, templates, VAT archive
-
----
-
-## TECH STACK — MEMORIZE THIS
+## Tech Stack
 
 | Layer | Technology | Version | Notes |
 |---|---|---|---|
-| Framework | **Next.js** (App Router) | `15.5.11` | NOT Pages Router |
-| UI Runtime | **React** | `^19.0.0` | |
-| Language | **TypeScript** | `^5` | Strict mode expected |
-| Styling | **Tailwind CSS** | `^3.4.1` | Token-based only |
+| Framework | **Next.js** (App Router) | `^15.5.11` | App Router only (no Pages Router) |
+| UI Runtime | **React** | `^19.0.0` | `@types/react` `^19.0.0` |
+| Language | **TypeScript** | `^5` | Strict mode |
+| Styling | **Tailwind CSS** | `^3.4.1` | Brand tokens in `tailwind.config.ts` |
 | Animation | **Framer Motion** | `^11.0.24` | |
-| Icons | **Lucide React** | `^0.363.0` | |
-| Charts | **Chart.js** + react-chartjs-2 | `^4.5.1` | |
-| Deployment | **Vercel** | — | Auto on `main` push |
+| Icons | **Lucide React** + `react-icons` | `^0.363.0` / `^5.5.0` | |
+| Charts | **Chart.js** + `react-chartjs-2` | `^4.5.1` / `^5.3.1` | |
+| Export Tools | `html2canvas` · `jspdf` · `dom-to-image-more` | — | Brand Factory & deck exports |
+| Deployment | **Vercel** | — | Auto-deploy on `main` push |
 
 ---
 
-## THE n-LAW PROTOCOL — NON-NEGOTIABLE
+## The n-Law Protocol (Canonical Source: [`./THE_n_LAW.md`](./THE_n_LAW.md))
 
-Every engineering decision MUST be measured against these laws. Violating them is not permitted.
-
-| Law | Title | Rule |
+| Rule | Title | Mandate |
 |---|---|---|
-| **01** | Zero Approximation | No guessing. No approximation. Discrepancy > 0.01% = re-verify. |
-| **02** | Pure Vectoring | Logo is SVG-only. No raster exports. No inlined paths outside `RefinedLogo.tsx`. |
-| **03** | No Silicone Solutions | Every implementation is a sovereign client asset. Zero vendor lock-in. |
-| **04** | Persistent Audit | Every automated workflow has a logging node. Root cause identifiable in < 120s. |
-
-Full text: `docs/THE_n_LAW.md` — read it if you need to understand design decisions.
+| **01** | **Zero Approximation** | Systematic audit required. Discrepancy > **0.1%** triggers re-verification. |
+| **02** | **Pure Vectoring** | Sentry logo mark is SVG-only. Single source of truth: `components/Branding/RefinedLogo.tsx` (`viewBox="0 0 358.846 350.3"`, Gold dot `cx="321.346" cy="37.5" r="37.5"`). |
+| **03** | **No Silicon Solutions** | Sovereign client ownership with zero vendor lock-in. |
+| **04** | **Persistent Audit** | Every automated workflow includes a persistent logging node (`< 120s` root-cause ID). |
 
 ---
 
-## ARCHITECTURE — KNOW THE STRUCTURE
+## Architecture & Live Route Map
 
-```
+```text
 INSPIRON-TECH/
 ├── app/
-│   ├── (main)/                  ← Route group: ALL public pages live here
-│   │   ├── layout.tsx           ← GlobalHeader + main + GlobalFooter shell
-│   │   ├── page.tsx             ← / → Command Center (Home)
-│   │   ├── about/
-│   │   ├── audit-vault/         ← Gated sales asset
-│   │   ├── case-studies/
-│   │   ├── client-feedback/
-│   │   ├── contact/
-│   │   ├── n-law/               ← Brand geometry lab
-│   │   ├── precision-audit/     ← Evidence vault
-│   │   ├── pricing/
-│   │   ├── privacy/
-│   │   └── services/
-│   ├── api/                     ← API routes
-│   ├── globals.css              ← Global styles + custom utility classes
-│   ├── icon.png                 ← System favicon (source of truth)
-│   └── layout.tsx               ← Root layout (SEO metadata)
-│
+│   ├── (main)/                        ← Public shell (GlobalHeader + GlobalFooter)
+│   │   ├── page.tsx                   ← / (Home + Our Products: AquaOS V6 & Healthcare LIS)
+│   │   ├── aquaos/page.tsx            ← /aquaos (Flagship AquaOS V 6.0 + FCR Diagnostic Console)
+│   │   ├── services/page.tsx          ← /services
+│   │   ├── case-studies/              ← /case-studies, /nobin-agro, /argus-properties
+│   │   ├── pricing/page.tsx           ← /pricing (Sovereign Systems vs SME Retainers)
+│   │   ├── about/page.tsx             ← /about
+│   │   ├── contact/page.tsx           ← /contact (WhatsApp intake with popup fallback)
+│   │   ├── n-law/page.tsx             ← /n-law (Brand Geometry Lab; brand. subdomain target)
+│   │   ├── precision-audit/page.tsx   ← /precision-audit (Evidence Vault)
+│   │   ├── audit-vault/page.tsx       ← /audit-vault (Cookie-gated via AUDIT_TOKEN -> /401)
+│   │   ├── client-feedback/page.tsx   ← /client-feedback
+│   │   ├── privacy/ & privacy/delete/ ← Legal & data deletion
+│   │   ├── terms/page.tsx             ← Terms of Service
+│   │   └── 401/page.tsx               ← Unauthorized gate page
+│   ├── api/
+│   │   ├── claude/route.ts            ← Protected by x-inspiron-key (CLAUDE_ROUTE_SECRET) + rate limit
+│   │   ├── webhook/route.ts           ← Meta HMAC x-hub-signature-256 verified (WHATSAPP_APP_SECRET)
+│   │   └── client-feedback/route.ts   ← Rate-limited + honeypot guarded Notion intake
+│   ├── pitch-deck/upwork-portfolio/   ← Public 6-page portfolio view (no private investor slides)
+│   ├── social-assets/page.tsx         ← /social-assets (Sovereign Brand Factory incl. AquaOS V6)
+│   ├── upwork-assets/page.tsx         ← /upwork-assets
+│   ├── opengraph-image.tsx            ← Dynamic /opengraph-image generator
+│   ├── globals.css                    ← Self-hosted Neo Sans Pro + Li Ador Noirrit
+│   └── layout.tsx                     ← Root SEO metadata (metadataBase: https://inspiron.tech)
 ├── components/
-│   ├── Branding/
-│   │   └── RefinedLogo.tsx      ← ⚠ SINGLE SOURCE OF TRUTH for logo
-│   ├── Footer/
-│   │   └── GlobalFooter.tsx
-│   ├── Navigation/
-│   │   ├── GlobalHeader.tsx     ← Desktop nav + mobile hamburger trigger
-│   │   └── TerminalDatapad.tsx  ← Mobile drawer (85vw slide-in from LEFT)
-│   ├── InstitutionalHero.tsx    ← Home page hero
-│   └── ui/                      ← Primitive UI components
-│
-├── public/
-│   └── fonts/                   ← Neo Sans Pro (self-hosted, local)
-│
-├── docs/
-│   └── THE_n_LAW.md
-│
-├── tailwind.config.ts           ← Brand design tokens (source of truth)
-├── CLAUDE.md                    ← This file
-└── package.json
+│   ├── AquaOS/FcrDiagnosticConsole.tsx
+│   ├── Branding/RefinedLogo.tsx       ← Single source of truth for Sentry icon & lockup
+│   ├── CaseStudies/NobinAgroCarousel.tsx
+│   ├── Footer/GlobalFooter.tsx
+│   ├── Navigation/GlobalHeader.tsx    ← Desktop nav + AquaOS V6 + Healthcare LIS ↗
+│   ├── Navigation/TerminalDatapad.tsx ← Mobile slide-in drawer (85vw from left)
+│   ├── InstitutionalHero.tsx
+│   └── ui/
+├── lib/notifications.ts               ← Shared Notion & WhatsApp Cloud API helpers
+├── middleware.ts                      ← /audit-vault token gate + brand. -> /n-law rewrite
+├── vercel.json                        ← Canonical redirect map
+├── public/fonts/                      ← NeoSansPro-*.woff (8) + LiAdorNoirrit-*.ttf (3)
+├── THE_n_LAW.md                       ← Canonical constitution
+└── docs/SS-BRAND-IDENTITY-N-LAW.md    ← Condensed geometry spec
 ```
 
 ---
 
-## BRAND DESIGN TOKENS — ALWAYS USE TOKENS, NEVER RAW HEX
+## Brand Tokens & Typography
 
-```ts
-// tailwind.config.ts — Kinetic Palette · Sovereign Brand Manual v1.2.0
-colors: {
-  "action-gold":         "#FFD700",   // Primary Accent — Gold Indicator Node
-  "electric-cyan":       "#00D2FF",   // Core Brand — Operational Signal
-  "deep-navy-black":     "#010409",   // Canvas Foundation
-  "institutional-white": "#FFFFFF",   // Typographic Base
-}
-```
-
-**Typography:** `Neo Sans Pro` → class: `font-institutional` (self-hosted in `public/fonts/`)  
-**Never** use `font-sans` or system fonts in brand contexts.
+- **Colors (`tailwind.config.ts`):** `deep-navy-black` (`#010409`), `electric-cyan` (`#00D2FF`), `action-gold` (`#FFD700`), `institutional-white` (`#FFFFFF`).
+- **Fonts (`public/fonts/`):** `'Neo Sans Pro'` (`font-institutional`) for English; `'Li Ador Noirrit'` (hyphenated `.ttf` files only) for Bengali script. Never substitute `Inter`, `Arial`, or `Noto Sans Bengali`.
 
 ---
 
-## LOGO — ABSOLUTE RULES
+## Public-Repo Security & Client Confidentiality Gate
 
-- **Single Source of Truth:** `components/Branding/RefinedLogo.tsx`
-- **Never** inline SVG logo paths anywhere else
-- **Always** import and render `<RefinedLogo />`
-- **Geometry Lock:** `viewBox="0 0 358.846 350.3"`
-- **Golden Dot:** `cx="321.346" cy="37.5" r="37.5"`
-- **Vertical Spine:** locked at `X = 321.346`
-- **Tolerance:** `±0.001px` — do not modify these values
-
----
-
-## NAVIGATION ARCHITECTURE
-
-- **Desktop:** `GlobalHeader.tsx` owns desktop nav links
-- **Mobile:** `TerminalDatapad.tsx` — 85vw slide-in drawer from LEFT, lives **inside** `GlobalHeader` (not in layout)
-- **`MobileCommandMenu.tsx` is DEPRECATED** — do not use it, do not reference it, pending deletion
-- Mobile hamburger trigger lives in `GlobalHeader`, not separately
+1. **API Security:** Never expose unauthenticated paid LLM endpoints (`/api/claude` requires `CLAUDE_ROUTE_SECRET` + rate limiting) or unsigned Meta webhooks (`/api/webhook` requires `WHATSAPP_APP_SECRET` HMAC verification). Never log raw phone numbers or message bodies.
+2. **No Internal Artifacts:** Never commit `*.log`, `build_log.txt`, private investor decks, internal pipeline targets, or raw internal prompts inside `public/`.
+3. **Nobin Agro Farm (`AquaOS V 6.0`) Permission Boundary:**
+   - **Permitted (with explicit MD Mr. S M Ehsanul Hoque Nobin disclosure):** Farm name (`Nobin Agro Farm`), Kaliakoir Gazipur address, `66` pond cohorts (`36` active / `30` closed), `7` sites/depots, `18` fish species, `2,136.2 MT` live harvest, `1,725.15 MT` Tilapia (`753g` ABW), `308,677.5 KG` / `1,641,830 pcs` `Account 5099` zero-sum parity (`Δ 0.0 kg`), `1.33` closed `eFCR`, daily/7-day feed bags, `11`-category medicine tracker, `Suspense ৳ 0.00`.
+   - **Strictly Excluded:** Company P&L, net profit, turnover figures, owner capital/equity, customer advances, supplier rebate amounts, bank account/STL numbers, landlord personal names, staff logins, and client mobile numbers.
+4. **Nomenclature & Navigation:** Always use `Command Console` or `Command View` (never deprecated legacy labels). `GlobalHeader` and `TerminalDatapad` are the canonical nav components.
 
 ---
 
-## COMMIT PROTOCOL
-
-Always follow this format when committing:
-
-```
-feat(scope):      New feature
-fix(scope):       Bug fix
-docs(scope):      Documentation only
-refactor(scope):  Refactor with no feature change
-chore(scope):     Dependency/tooling update
-style(scope):     Visual/CSS only, no logic change
-```
-
-Common scopes: `nav`, `mobile`, `services`, `home`, `pricing`, `contact`, `footer`, `logo`, `fonts`, `n-law`, `readme`, `deps`
-
----
-
-## WHAT YOU MUST NOT DO
-
-1. **Never** use raw hex colors — always use Tailwind tokens
-2. **Never** inline SVG logo paths — always use `<RefinedLogo />`
-3. **Never** use `MobileCommandMenu.tsx` — it's deprecated
-4. **Never** use the Pages Router pattern — this is App Router only
-5. **Never** install unnecessary dependencies — n-Law 03 (Zero Vendor Lock-in)
-6. **Never** approximate measurements, padding, or layout values — n-Law 01
-7. **Never** write to production without a plan reviewed by the operator
-8. **Never** delete files without explicit operator confirmation
-
----
-
-## WHAT YOU MUST DO
-
-1. **Read before writing** — understand existing patterns before adding anything
-2. **Plan before executing** — for any multi-file change, present a plan first
-3. **Maintain token discipline** — all colors, fonts, and spacing via Tailwind tokens
-4. **Respect the App Router** — use `app/` directory conventions, `use client` where needed
-5. **Preserve n-Law compliance** — every change passes all 4 laws
-6. **Log significant changes** — note what changed and why
-7. **Ask when uncertain** — operator prefers clarity over speed
-
----
-
-## LOCAL DEVELOPMENT
+## Local Development & Commit Protocol
 
 ```bash
-npm install          # Install dependencies
-npm run dev          # Dev server → http://localhost:3000
-npm run build        # Production build
-npm run start        # Start production server
-npm run lint         # Lint check
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # Production build verification
+npm run lint
 ```
 
-> **Note:** Fonts (Neo Sans Pro) are self-hosted in `public/fonts/`. Ensure files are present before production builds.
+**Commit format:** `type(scope): summary` (`feat`, `fix`, `docs`, `refactor`, `chore`, `style`).
 
----
-
-## CURRENT KNOWN STATE
-
-- Framework: Next.js 15.5.11 (App Router) — stable
-- Deployment: Live at https://inspiron.tech via Vercel
-- Mobile nav: `TerminalDatapad.tsx` is the canonical mobile drawer
-- `MobileCommandMenu.tsx` is deprecated (do not use)
-- All routes public except gated content in `/audit-vault`
-
----
-
-## SESSION LOGGING
-
-At the end of any significant work session, save a session log to:  
-`SECTOR-ALPHA-COMMAND/INTELLIGENCE-CORE/SESSION-LOGS/`
-
-Format: `YYYY-MM-DD_BRIEF-TITLE.md`
-
-Minimum log content:
-- What was changed
-- Why it was changed
-- Files affected
-- Any open issues or next steps
-
----
-
-*Last updated: 2026 · OPERATION-NEURAL-BRIDGE · SECTOR-BRAVO-OPERATIONS*  
-*Operator: MD ABU HASAN · INSPIRON TECH · hello@inspiron.tech*
+*INSPIRON TECH · MD ABU HASAN · `hello@inspiron.tech`*

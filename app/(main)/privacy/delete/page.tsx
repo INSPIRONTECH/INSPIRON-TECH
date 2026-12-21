@@ -16,7 +16,7 @@ export default function DataDeletion() {
           Data Deletion Request
         </h1>
         <p className="text-institutional-white/50 text-sm">
-          INSPIRON TECH &middot; WABA ID: 1577018143668769
+          INSPIRON TECH &middot; Meta Verified Tech Provider &middot; Data Privacy Desk
         </p>
       </header>
 

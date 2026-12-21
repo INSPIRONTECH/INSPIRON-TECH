@@ -3,30 +3,22 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+    metadataBase: new URL("https://inspiron.tech"),
     title: "INSPIRON TECH | ERP Architect | Listed Manager.io Advisor",
-    description: "We architect workflow logic in Manager.io. 14+ years IT infrastructure, 10+ industries, NBR/VAT-ready (Mushak 6.3), custom dashboards, zero-data-loss migrations. 20+ active clients, 100+ migrations. 0.1% error tolerance.",
-    keywords: "Manager.io Bangladesh, cloud accounting, Manager.io advisor, NBR VAT compliance, Mushak 6.3, Tally migration, financial architecture, INSPIRON TECH, Dhaka",
+    description: "I Don't Install Software. I Architect Logic. 14+ years IT infrastructure, 15+ industries, AquaOS V 6.0 commercial aquaculture intelligence, NBR/VAT-ready (Mushak 6.3), zero-loss migrations. 20+ active clients, 100+ migrations. 0.1% error tolerance.",
+    keywords: "Manager.io Bangladesh, AquaOS, aquaculture ERP, cloud accounting, Manager.io advisor, NBR VAT compliance, Mushak 6.3, Tally migration, financial architecture, INSPIRON TECH, Dhaka",
     openGraph: {
         title: "INSPIRON TECH | ERP Architect | Listed Manager.io Advisor",
-        description: "We architect workflow logic in Manager.io. 14+ years IT infrastructure, 10+ industries, NBR/VAT (Mushak 6.3), 20+ active clients, 100+ migrations.",
+        description: "I Don't Install Software. I Architect Logic. 14+ years IT infrastructure, 15+ industries, AquaOS V 6.0, NBR/VAT (Mushak 6.3), 20+ active clients, 100+ migrations.",
         type: "website",
         locale: "en_BD",
         siteName: "INSPIRON TECH",
-        url: "https://www.inspiron.tech/",
-        images: [
-            {
-                url: "https://www.inspiron.tech/og-image.png",
-                width: 1200,
-                height: 630,
-                alt: "INSPIRON TECH | ERP Architect | Listed Manager.io Advisor",
-            },
-        ],
+        url: "https://inspiron.tech",
     },
     twitter: {
         card: "summary_large_image",
         title: "INSPIRON TECH | ERP Architect | Listed Manager.io Advisor",
-        description: "We architect workflow logic in Manager.io. 14+ years IT infrastructure, 10+ industries, NBR/VAT (Mushak 6.3), 20+ active clients, 100+ migrations.",
-        images: ["https://www.inspiron.tech/og-image.png"],
+        description: "I Don't Install Software. I Architect Logic. Theory is Free. Logic is Expensive.",
     },
 };
 
@@ -36,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <head>
                 <meta name="viewport" content="width=device-width, initial-scale=1" />
                 {/* Favicon is handled automatically by app/icon.png */}
+                {/* OpenGraph image is generated automatically by app/opengraph-image.tsx */}
                 {/* Google Analytics */}
                 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FWQ61RFPLX"></script>
                 <script dangerouslySetInnerHTML={{

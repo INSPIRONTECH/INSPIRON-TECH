@@ -73,8 +73,8 @@ const PageOne = () => (
       <div className="flex gap-6 mt-[48px]">
         {[
           { value: '20+', label1: 'Businesses', label2: 'Transformed' },
-          { value: '14,478', label1: 'Transactions', label2: 'Migrated' },
-          { value: '0.0%', label1: 'Error Rate', label2: 'Achieved' }
+          { value: '31,842+', label1: 'AquaOS Records', label2: 'Verified' },
+          { value: '0.0%', label1: '5099 Variance', label2: 'Achieved' }
         ].map((stat, i) => (
           <div key={i} className="border border-action-gold/[0.3] bg-action-gold/[0.02] px-6 py-5 rounded-xl w-[30%]">
             <div className="text-action-gold text-3xl font-[900] mb-1">{stat.value}</div>
@@ -182,7 +182,7 @@ const PageThree = () => (
   <PageWrapper pageNum={3}>
     <div className="mb-6">
       <div className="inline-block px-3 py-1 rounded-full border border-institutional-white/[0.2] text-white text-[9px] font-bold tracking-widest uppercase mb-4 bg-institutional-white/[0.05]">
-        CASE STUDY 01 · AQUACULTURE · ৳100+ CRORE OPERATION
+        CASE STUDY 01 · AQUACULTURE · AQUAOS V 6.0
       </div>
       <h2 className="text-[28px] text-white font-bold mb-1">Nobin Agro Farm</h2>
       <div className="text-[16px] text-action-gold">From Accounting Blackhole to Real-Time Control</div>
@@ -193,18 +193,18 @@ const PageThree = () => (
         <div>
           <div className="inline-block px-3 py-1 bg-[rgba(255,50,50,0.1)] border border-[rgba(255,50,50,0.3)] text-[#ff6b6b] text-[10px] font-bold tracking-wider rounded mb-3">PROBLEM</div>
           <p className="text-[13px] text-institutional-white/[0.65] leading-[1.6]">
-            30 ponds. Zero financial visibility at pond level. Feed costs recorded as bulk purchases, not allocated per pond. No batch profitability, no mortality accounting. Decisions made on memory, not data.
+            66 pond cohorts across 7 farm sites and 18 species. Template accounting software counts Taka and boxes — it cannot track juvenile biomass transfers, partial-harvest intervals, or per-decimal pond load.
           </p>
         </div>
 
         <div>
           <div className="inline-block px-3 py-1 bg-electric-cyan/[0.1] border border-electric-cyan/[0.3] text-electric-cyan text-[10px] font-bold tracking-wider rounded mb-3">WHAT I BUILT</div>
           <ul className="text-[13px] text-institutional-white/[0.75] leading-[1.6] space-y-3">
-            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Pond-level cost centers (Projects) for batch tracking</li>
-            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Production order logic: feed consumption per pond/cycle</li>
-            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Mortality accounting — dead stock as operating expense</li>
-            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Lease amortization across 14,478 transactions</li>
-            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Real-time executive dashboard</li>
+            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> 66 pond cohorts (36 active / 30 closed) &amp; 5-category KG/Dec load</li>
+            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Account 5099 zero-sum transfers: 308,677.5 KG (IN == OUT, Δ 0.0 kg)</li>
+            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> BIO-03 mortality (৳0 GL) &amp; 11-category medicine matrix</li>
+            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Zero-Search Report Book + 1-click gold Tilapia A4 print</li>
+            <li className="flex gap-2"><span className="text-electric-cyan">✓</span> Pond-First A1–A10 bilingual voucher print suite</li>
           </ul>
         </div>
       </div>
@@ -212,10 +212,10 @@ const PageThree = () => (
       <div className="w-[50%] flex flex-col justify-between">
         <div className="grid grid-cols-2 gap-4">
           {[
-            { value: '40%', label1: 'Admin Cost', label2: 'Reduction' },
-            { value: '100%', label1: 'ROI Within', label2: '6 Months' },
-            { value: '14,478', label1: 'Transactions', label2: 'Migrated' },
-            { value: '0.0%', label1: 'Error', label2: 'Rate' }
+            { value: '66', label1: 'Pond', label2: 'Cohorts' },
+            { value: '2,136 MT', label1: 'Live Fish', label2: 'Harvested' },
+            { value: '308.7 MT', label1: '5099 Parity', label2: 'IN == OUT' },
+            { value: '1.33', label1: 'Closed', label2: 'eFCR' }
           ].map((stat, i) => (
             <div key={i} className="border border-action-gold/[0.3] bg-action-gold/[0.02] p-4 rounded-xl text-center">
               <div className="text-action-gold text-[28px] font-[900] mb-1">{stat.value}</div>
@@ -231,8 +231,8 @@ const PageThree = () => (
         </div>
 
         <div className="bg-action-gold text-deep-navy-black font-bold text-[13px] p-4 text-center rounded-xl uppercase tracking-wide leading-[1.4]">
-          ৳25–40 Lakhs Annual Financial Impact Documented<br/>
-          <span className="font-medium text-[10px] opacity-80">(Lease optimization + Feed commission recovery + Error reduction + Cash flow improvement)</span>
+          Real-time operational telemetry published with MD Mr. S M Ehsanul Hoque Nobin&apos;s permission<br/>
+          <span className="font-medium text-[10px] opacity-80">(Company P&amp;L, capital &amp; private banking withheld · Architected with Google #Gemini &amp; Anthropic #Claude)</span>
         </div>
       </div>
     </div>
@@ -301,11 +301,11 @@ const PageFour = () => (
         </div>
         <div className="border border-action-gold/[0.3] bg-action-gold/[0.03] p-5 rounded-xl flex items-start gap-3">
           <span className="text-action-gold text-lg leading-none mt-[1px]">✓</span>
-          <span className="text-white text-[13px] font-bold leading-snug">BDT 15M, 5-year engagement — 99% close probability</span>
+          <span className="text-white text-[13px] font-bold leading-snug">4-entity consolidated reporting architecture blueprint</span>
         </div>
 
         <div className="bg-action-gold text-deep-navy-black font-[900] text-[14px] p-5 text-center rounded-xl uppercase tracking-widest mt-2">
-          ⚡ ACTIVE PIPELINE: BDT 15,000,000
+          ⚡ MULTI-ENTITY GROUP ARCHITECTURE
         </div>
       </div>
     </div>

@@ -658,7 +658,7 @@ export default function NLawStandards() {
                             number="01"
                             title="Zero Approximation"
                             icon={<Scale className="text-aqua" size={32} />}
-                            content="All transaction data must be verified against field delivery challans. No manual entry is permitted without secondary systematic audit. Discrepancies > 0.01% trigger immediate re-verification."
+                            content="All transaction data must be verified against field delivery challans. No manual entry is permitted without secondary systematic audit. Discrepancies > 0.1% trigger immediate re-verification."
                             color="border-aqua"
                         />
                         <LawCard
@@ -670,7 +670,7 @@ export default function NLawStandards() {
                         />
                         <LawCard
                             number="03"
-                            title="No Silicone Solutions"
+                            title="No Silicon Solutions"
                             icon={<Code2 className="text-white" size={32} />}
                             content="We reject subscription-based dependency. Every implementation must be a sovereign asset owned by the client, built on open-source foundations with zero vendor lock-in."
                             color="border-white"

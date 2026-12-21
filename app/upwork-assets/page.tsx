@@ -82,10 +82,10 @@ const SLIDES = [
         id: "e1-case-study",
         label: "E1 Case Study",
         type: "case-study",
-        tag: "CASE STUDY · AQUACULTURE · ৳100+ CRORE",
-        headline: "14,478 Transactions.",
-        highlight: "Zero Errors. 6 Weeks.",
-        subtext: "Nobin Agro Farm — 30 ponds, real-time pond-level profitability, ৳25–40 Lakhs annual savings.",
+        tag: "CASE STUDY · AQUACULTURE · AQUAOS V 6.0",
+        headline: "66 Pond Cohorts.",
+        highlight: "2,136.2 MT Live Harvest.",
+        subtext: "Nobin Agro Farm (Gazipur) — 308.68 MT Account 5099 mass balance (IN == OUT, Δ 0.0 kg), 18 species & 7 depots.",
     },
     {
         id: "f1-proof-stats",
@@ -391,10 +391,10 @@ function BpmnFlowContent({ s }: { s: any }) {
 
 function CaseStudyContent({ s }: { s: any }) {
     const results = [
-        { icon: "🐟", label: "30 Ponds", sub: "Real-time per-pond P&L" },
-        { icon: "📊", label: "14,478 Txns", sub: "Zero-error migration" },
-        { icon: "💰", label: "৳25–40L", sub: "Annual savings impact" },
-        { icon: "⚡", label: "6 Weeks", sub: "From chaos to live system" },
+        { icon: "🐟", label: "66 Cohorts", sub: "36 Active · 30 Closed · 7 Sites" },
+        { icon: "📊", label: "2,136.2 MT", sub: "Live harvest across 18 species" },
+        { icon: "⚖️", label: "Δ 0.0 kg", sub: "5099 mass balance (308.68 MT)" },
+        { icon: "⚡", label: "৳ 0.00", sub: "Suspense across 31,842+ records" },
     ];
     return (
         <div style={{ display: "flex", flexDirection: "column" as const, height: "100%", width: "100%" }}>
@@ -408,7 +408,7 @@ function CaseStudyContent({ s }: { s: any }) {
                     <div style={{ display: "flex", gap: 16, marginBottom: 24 }}>
                         <div style={{ flex: 1, backgroundColor: "rgba(239,68,68,0.08)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: 16, padding: "20px 24px", boxSizing: "border-box" as const }}>
                             <div style={{ fontSize: 18, fontWeight: 700, color: "#ef4444", marginBottom: 12, textTransform: "uppercase" as const, letterSpacing: "0.1em" }}>Before</div>
-                            {["Excel spreadsheets per pond", "No batch profitability", "Feed cost unallocated", "Supplier commissions lost"].map((item, i) => (
+                            {["Template software lacks biology", "No partial-harvest FCR", "No juvenile kg/pcs tracking", "Generic receipt party blocks"].map((item, i) => (
                                 <div key={i} style={{ display: "flex", gap: 10, marginBottom: 8, fontSize: 20, color: "#d1d5db" }}>
                                     <span style={{ color: "#ef4444" }}>✗</span> {item}
                                 </div>
@@ -416,7 +416,7 @@ function CaseStudyContent({ s }: { s: any }) {
                         </div>
                         <div style={{ flex: 1, backgroundColor: `${CYAN}0D`, border: `1px solid ${CYAN}35`, borderRadius: 16, padding: "20px 24px", boxSizing: "border-box" as const }}>
                             <div style={{ fontSize: 18, fontWeight: 700, color: CYAN, marginBottom: 12, textTransform: "uppercase" as const, letterSpacing: "0.1em" }}>After</div>
-                            {["Real-time pond cost center", "Per-batch profitability live", "Feed allocated via write-off", "৳10–22L commissions recovered"].map((item, i) => (
+                            {["5099 zero-sum mass balance", "2-harvest interval eFCR/ADG", "11-category medicine matrix", "A1–A10 Pond Hero vouchers"].map((item, i) => (
                                 <div key={i} style={{ display: "flex", gap: 10, marginBottom: 8, fontSize: 20, color: WHITE }}>
                                     <span style={{ color: CYAN }}>✓</span> {item}
                                 </div>
@@ -453,7 +453,7 @@ function ProofStatsContent({ s }: { s: any }) {
     const creds = [
         "ERP Architect | Listed Manager.io Advisor — Bangladesh",
         "Community Theme & Extension Developer",
-        "BASIS Registered · TRADE-DSCC-0045632025",
+        "Meta Verified Tech Provider · TRADE-DSCC-0045632025",
         "ID Verified Upwork Freelancer",
         "Active Forum Contributor — Global Community",
     ];
@@ -514,7 +514,7 @@ function ContactCtaContent({ s }: { s: any }) {
 
             {/* Footer credentials */}
             <div style={{ marginTop: 40, display: "flex", gap: 24, justifyContent: "center" }}>
-                {["ERP Architect | Listed Manager.io Advisor", "ID Verified · Upwork", "BASIS Registered"].map((item, i) => (
+                {["ERP Architect | Listed Manager.io Advisor", "ID Verified · Upwork", "Meta Verified Tech Provider"].map((item, i) => (
                     <div key={i} style={{ padding: "10px 24px", border: `1px solid ${CYAN}30`, borderRadius: 9999, fontSize: 20, color: CYAN, backgroundColor: `${CYAN}0A` }}>
                         ✓ {item}
                     </div>

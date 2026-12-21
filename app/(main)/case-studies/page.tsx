@@ -21,40 +21,46 @@ export default function CaseStudiesPage() {
             <section className="py-24 px-8 border-b border-white/5">
                 <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
                     <div>
-                        <div className="text-electric-cyan font-bold tracking-widest uppercase mb-4 text-sm">Case Study #01 — Aquaculture & Livestock</div>
+                        <div className="text-electric-cyan font-bold tracking-widest uppercase mb-4 text-sm">Case Study #01 — Commercial Aquaculture (AquaOS V 6.0)</div>
                         <h2 className="font-institutional text-3xl md:text-5xl font-medium uppercase tracking-tight mb-6">
-                            Nobin Agro (Gazipur)
+                            Nobin Agro Farm (Gazipur)
                         </h2>
                         <p className="text-xl text-gray-300 mb-8 font-light leading-relaxed">
-                            A massive 30-pond aquaculture and livestock operation facing inventory chaos.
+                            66 commercial pond cohorts across 7 farm sites and 18 species — unified inside double-entry accounting.
                         </p>
 
                         <div className="space-y-8">
                             <div>
                                 <h3 className="text-action-gold font-bold uppercase tracking-wider text-sm mb-2">The Challenge</h3>
                                 <p className="text-gray-400 leading-relaxed">
-                                    Tracking profitability for 30 separate ponds and livestock batches. Feed was purchased in bulk but consumed daily across different sheds/ponds. Mortality rates were untracked expenses.
+                                    Template software counts Taka and boxes — it breaks when 0.25g fry grow into 950g fish, transfer across nursery-to-growout ponds, and harvest in partial dawn nettings across 7 depots.
                                 </p>
                             </div>
                             <div>
-                                <h3 className="text-electric-cyan font-bold uppercase tracking-wider text-sm mb-2">The Architecture</h3>
+                                <h3 className="text-electric-cyan font-bold uppercase tracking-wider text-sm mb-2">The Architecture (AquaOS V 6.0)</h3>
                                 <ul className="space-y-2 text-gray-400">
                                     <li className="flex gap-3">
                                         <TrendingUp size={20} className="text-electric-cyan shrink-0" />
-                                        <span><strong>Projects:</strong> Each pond cycle and livestock batch created as a separate Project.</span>
+                                        <span><strong>66 Pond Cohorts:</strong> Active (36) &amp; closed (30) biological batches with 5-category KG/Dec carrying load.</span>
                                     </li>
                                     <li className="flex gap-3">
                                         <Layers size={20} className="text-electric-cyan shrink-0" />
-                                        <span><strong>Production Orders:</strong> Daily feed consumption recorded to move cost from Inventory &rarr; WIP (Project).</span>
+                                        <span><strong>Account 5099 Zero-Sum Transfers:</strong> 308,677.5 KG (1,641,830 pcs) balanced IN == OUT (Δ 0.0 kg).</span>
                                     </li>
                                     <li className="flex gap-3">
                                         <BookOpen size={20} className="text-electric-cyan shrink-0" />
-                                        <span><strong>Custom COA:</strong> Specific accounts for Mortality Loss to track dead stock value.</span>
+                                        <span><strong>Pond-First Print &amp; Bio-Safety:</strong> A1–A10 bilingual vouchers, BIO-03 mortality (৳0 GL) &amp; 11-category medicine matrix.</span>
                                     </li>
                                 </ul>
-                                <div className="mt-8">
+                                <p className="text-[11px] text-gray-500 mt-4 leading-relaxed">
+                                    Real-time operational telemetry published with permission of MD Mr. S M Ehsanul Hoque Nobin (P&amp;L, capital &amp; banking withheld). Architected with Google #Gemini &amp; Anthropic #Claude frontier models.
+                                </p>
+                                <div className="mt-8 flex flex-wrap gap-3">
                                     <Link href="/case-studies/nobin-agro" className="inline-flex items-center gap-2 text-action-gold hover:text-white font-bold tracking-widest uppercase text-sm border border-action-gold/30 rounded-xl px-6 py-3 hover:bg-action-gold/10 transition-all glow-cyan cursor-pointer">
-                                        <Printer size={16} /> View Carousel Case Study &rarr;
+                                        <Printer size={16} /> View 12-Slide Proof Deck &rarr;
+                                    </Link>
+                                    <Link href="/aquaos" className="inline-flex items-center gap-2 text-electric-cyan hover:text-white font-bold tracking-widest uppercase text-sm border border-electric-cyan/30 rounded-xl px-6 py-3 hover:bg-electric-cyan/10 transition-all cursor-pointer">
+                                        Explore AquaOS V 6.0 &rarr;
                                     </Link>
                                 </div>
                             </div>
@@ -63,16 +69,16 @@ export default function CaseStudiesPage() {
                     <div className="bg-white/5 p-10 rounded-[40px] border border-white/10">
                         <div className="grid grid-cols-2 gap-8 text-center">
                             <div className="p-6 bg-black/20 rounded-2xl">
-                                <div className="text-4xl font-bold text-white mb-2">30+</div>
-                                <div className="text-xs uppercase tracking-widest text-gray-500">Ponds Tracked</div>
+                                <div className="text-4xl font-bold text-white mb-2">66</div>
+                                <div className="text-xs uppercase tracking-widest text-gray-500">Pond Cohorts</div>
                             </div>
                             <div className="p-6 bg-black/20 rounded-2xl">
-                                <div className="text-4xl font-bold text-action-gold mb-2">100%</div>
-                                <div className="text-xs uppercase tracking-widest text-gray-500">Feed Traceability</div>
+                                <div className="text-4xl font-bold text-action-gold mb-2">2,136 MT</div>
+                                <div className="text-xs uppercase tracking-widest text-gray-500">Live Harvest</div>
                             </div>
                             <div className="p-6 bg-black/20 rounded-2xl col-span-2">
-                                <div className="text-4xl font-bold text-electric-cyan mb-2">Real-Time</div>
-                                <div className="text-xs uppercase tracking-widest text-gray-500">Batch Profitability</div>
+                                <div className="text-4xl font-bold text-electric-cyan mb-2">Δ 0.0 KG</div>
+                                <div className="text-xs uppercase tracking-widest text-gray-500">5099 Mass Balance · Suspense ৳ 0.00</div>
                             </div>
                         </div>
                     </div>

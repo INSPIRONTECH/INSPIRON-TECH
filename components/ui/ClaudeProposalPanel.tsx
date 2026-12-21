@@ -4,9 +4,9 @@ import { Sparkles, TrendingUp, Zap, ArrowRight, CheckCircle } from "lucide-react
 import { clsx } from "clsx";
 
 // ─────────────────────────────────────────────────────────────────────────────
-// ClaudeProposalPanel — WEB-COMMAND-HQ
-// Renders AI-generated 3-tier proposal from /api/claude
-// Brand tokens from tailwind.config.ts (Sovereign Brand Manual v1.2.0)
+// ClaudeProposalPanel — INSPIRON TECH
+// Renders structured architectural scoping brief from /api/claude
+// Brand tokens from tailwind.config.ts
 // ─────────────────────────────────────────────────────────────────────────────
 
 interface ProposalTier {

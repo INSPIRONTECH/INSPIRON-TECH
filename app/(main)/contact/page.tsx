@@ -13,17 +13,21 @@ export default function ContactPage() {
         message: '',
     });
     const [submitted, setSubmitted] = useState(false);
+    const [waFallbackUrl, setWaFallbackUrl] = useState('');
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
-        // In a real app, this would send to an API.
-        // For now, we simulate success and maybe redirect to WhatsApp.
+        const plainText = [
+            `Name: ${formData.name.trim()}`,
+            `Business: ${formData.business.trim() || 'Not specified'}`,
+            `Email: ${formData.email.trim()}`,
+            `Phone: ${formData.phone.trim()}`,
+            `Workflow Challenge: ${formData.message.trim()}`,
+        ].join('\n');
+        const waUrl = `https://wa.me/8801719300849?text=${encodeURIComponent(plainText)}`;
+        setWaFallbackUrl(waUrl);
         setSubmitted(true);
-        setTimeout(() => setSubmitted(false), 5000);
-
-        // Optional: Auto-format a WhatsApp message
-        const text = `Name: ${formData.name}%0AEmail: ${formData.email}%0APhone: ${formData.phone}%0ABusiness: ${formData.business}%0AMessage: ${formData.message}`;
-        window.open(`https://wa.me/8801719300849?text=${text}`, '_blank');
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
     };
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -202,7 +206,7 @@ export default function ContactPage() {
                                 className="w-full gold-racer haptic-button py-4 rounded-xl font-bold uppercase tracking-widest text-sm flex items-center justify-center gap-2 group"
                             >
                                 {submitted ? (
-                                    <span className="text-deep-navy-black">Sent Successfully</span>
+                                    <span className="text-deep-navy-black">WhatsApp Intake Ready</span>
                                 ) : (
                                     <>
                                         <span>Transmit Request</span>
@@ -210,8 +214,21 @@ export default function ContactPage() {
                                     </>
                                 )}
                             </button>
+                            {waFallbackUrl && (
+                                <p className="text-xs text-center text-electric-cyan mt-3">
+                                    Popup blocked?{' '}
+                                    <a
+                                        href={waFallbackUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="underline font-bold hover:text-action-gold"
+                                    >
+                                        Open pre-filled WhatsApp message →
+                                    </a>
+                                </p>
+                            )}
                             <p className="text-xs text-center text-gray-600 mt-4">
-                                This will open WhatsApp with your pre-filled details for instant connection.
+                                Opens WhatsApp directly with your pre-filled architectural brief.
                             </p>
                         </form>
                     </div>

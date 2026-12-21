@@ -29,7 +29,7 @@ const COMPLIANCE = [
         external: false,
     },
     {
-        label: 'BASIS REGISTERED',
+        label: 'META VERIFIED TECH PROVIDER',
         href: null,
         external: false,
     },

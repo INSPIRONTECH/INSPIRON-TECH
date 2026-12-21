@@ -1,7 +1,3 @@
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--  INSPIRON-TECH · INSPIRON TECH · README v2026.1                      -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
 ```
@@ -20,16 +16,17 @@
    ╚═╝   ╚══════╝ ╚═════╝╚═╝  ╚═╝
 ```
 
-**"I do not install software. I architect logic."**
+**"I Don't Install Software. I Architect Logic."**  
+**"Theory is Free. Logic is Expensive."**
 
 [![Status](https://img.shields.io/badge/STATUS-LIVE-00D2FF?style=for-the-badge&labelColor=010409)](https://inspiron.tech)
-[![Framework](https://img.shields.io/badge/Next.js-15.1-white?style=for-the-badge&logo=next.js&labelColor=010409)](https://nextjs.org)
+[![Next.js](https://img.shields.io/badge/Next.js-15.5-white?style=for-the-badge&logo=next.js&labelColor=010409)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&labelColor=010409)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&labelColor=010409)](https://typescriptlang.org)
 [![Tailwind](https://img.shields.io/badge/Tailwind-3.4-38BDF8?style=for-the-badge&logo=tailwindcss&labelColor=010409)](https://tailwindcss.com)
-[![Deploy](https://img.shields.io/badge/Vercel-DEPLOYED-FFD700?style=for-the-badge&logo=vercel&labelColor=010409)](https://vercel.com/inspirontech)
+[![Deploy](https://img.shields.io/badge/Vercel-DEPLOYED-FFD700?style=for-the-badge&logo=vercel&labelColor=010409)](https://inspiron.tech)
 
-**Architect:** MD ABU HASAN · ERP Architect | Listed Manager.io Advisor · DHAKA, BD
+**Founder & Chief Architect:** MD ABU HASAN · ERP Architect | Listed Manager.io Advisor · Dhaka, BD
 
 </div>
 
@@ -37,9 +34,9 @@
 
 ## 01 · Overview
 
-**INSPIRON-TECH** is the production codebase for [INSPIRON TECH](https://inspiron.tech) — ERP Architect | Listed Manager.io Advisor. This repository is not a template. It is a precision-engineered web system built to convert institutional authority into verifiable client outcomes.
+**INSPIRON-TECH** is the production codebase for [inspiron.tech](https://inspiron.tech) — the institutional platform, Sovereign Brand Factory, and product gateway for **INSPIRON TECH** (including **`AquaOS V 6.0`**, commercial aquaculture operational intelligence).
 
-Every component, route, and design token follows the **n-Law Protocol** — a set of geometric and operational rules governing pixel integrity, brand consistency, and zero-approximation logic.
+Every component, route, and design token adheres to the **n-Law Protocol** ([`./THE_n_LAW.md`](./THE_n_LAW.md)).
 
 ---
 
@@ -47,207 +44,83 @@ Every component, route, and design token follows the **n-Law Protocol** — a se
 
 | Layer | Technology | Version |
 |---|---|---|
-| Framework | Next.js (App Router) | `^15.1.0` |
+| Framework | Next.js (App Router) | `^15.5.11` |
 | UI Runtime | React | `^19.0.0` |
 | Language | TypeScript | `^5` |
 | Styling | Tailwind CSS | `^3.4.1` |
 | Animation | Framer Motion | `^11.0.24` |
-| Icons | Lucide React | `^0.363.0` |
-| Charts | Chart.js + react-chartjs-2 | `^4.5.1` / `^5.3.1` |
-| Screenshot | html2canvas | `^1.4.1` |
-| Class Utility | clsx + tailwind-merge | `^2.1.0` / `^2.2.2` |
+| Icons | Lucide React / `react-icons` | `^0.363.0` / `^5.5.0` |
+| Charts | Chart.js + `react-chartjs-2` | `^4.5.1` / `^5.3.1` |
+| Export | `html2canvas` · `jspdf` · `dom-to-image-more` | — |
 | Deployment | Vercel | — |
 
 ---
 
-## 03 · Repository Structure
-
-```
-INSPIRON-TECH/
-│
-├── app/
-│   ├── (main)/                      # Route group — GlobalHeader + GlobalFooter
-│   │   ├── layout.tsx               # Shell: GlobalHeader + main + GlobalFooter
-│   │   ├── page.tsx                 # / · Command Center (Home)
-│   │   ├── about/                   # /about
-│   │   ├── audit-vault/             # /audit-vault · Gated Sales Asset
-│   │   ├── case-studies/            # /case-studies
-│   │   ├── client-feedback/         # /client-feedback
-│   │   ├── contact/                 # /contact
-│   │   ├── n-law/                   # /n-law · Brand Geometry Lab
-│   │   ├── precision-audit/         # /precision-audit · Evidence Vault
-│   │   ├── pricing/                 # /pricing
-│   │   ├── privacy/                 # /privacy
-│   │   └── services/                # /services
-│   │
-│   ├── api/                         # API Routes
-│   ├── globals.css                  # Global styles + custom utility classes
-│   ├── icon.png                     # System favicon (source of truth)
-│   └── layout.tsx                   # Root layout (SEO metadata)
-│
-├── components/
-│   ├── Branding/
-│   │   └── RefinedLogo.tsx          # ⚠ SINGLE SOURCE OF TRUTH for the logo
-│   ├── Footer/
-│   │   └── GlobalFooter.tsx         # Site-wide footer
-│   ├── Navigation/
-│   │   ├── GlobalHeader.tsx         # Desktop nav + mobile hamburger trigger
-│   │   └── TerminalDatapad.tsx      # Mobile drawer (85vw slide-in)
-│   ├── InstitutionalHero.tsx        # Home page hero section
-│   └── ui/                          # Primitive UI components
-│
-├── public/
-│   └── fonts/                       # Neo Sans Pro (local, self-hosted)
-│
-├── docs/
-│   └── THE_n_LAW.md                 # Geometric & operational constitution
-│
-├── tailwind.config.ts               # Brand design tokens
-├── tsconfig.json
-└── package.json
-```
-
----
-
-## 04 · Key Routes
+## 03 · Key Routes
 
 | Route | Classification | Purpose |
 |---|---|---|
-| `/` | **Public** | Command Center — primary conversion surface |
+| `/` | **Public** | Command Console — primary overview + `OUR PRODUCTS` |
+| `/aquaos` | **Public** | **`AquaOS V 6.0`** flagship showcase + interactive bilingual FCR Diagnostic Console |
 | `/services` | **Public** | Service protocol catalogue |
-| `/case-studies` | **Public** | Evidence-based case library |
-| `/pricing` | **Public** | Pricing matrix |
+| `/case-studies` | **Public** | Evidence-based case library (`/nobin-agro`, `/argus-properties`) |
+| `/pricing` | **Public** | Sovereign Industry Systems vs. SME monthly retainers |
 | `/about` | **Public** | Founder & institutional bio |
-| `/contact` | **Public** | Contact + consultation intake |
-| `/n-law` | **Public** | Brand geometry + operational law documentation |
-| `/precision-audit` | **Public** | Case study evidence vault |
-| `/audit-vault` | **Public** | Gated sales asset |
-| `/client-feedback` | **Public** | Client testimonial archive |
-| `/privacy` | **Legal** | Privacy protocol |
+| `/contact` | **Public** | Consultation intake (WhatsApp pre-filled brief) |
+| `/n-law` | **Public** | Brand geometry lab (`brand.inspiron.tech` rewrite target) |
+| `/precision-audit` | **Public** | Operational evidence vault |
+| `/audit-vault` | **Gated** | Cookie-token protected (`AUDIT_TOKEN` → `/401`) |
+| `/social-assets` | **Public** | Sovereign Brand Factory (incl. `AquaOS V6` `1080×1350` presets) |
+| `/client-feedback` | **Public** | Rate-limited client feedback intake |
+| `/privacy` · `/privacy/delete` · `/terms` | **Legal** | Privacy policy, data deletion, terms of service |
 
 ---
 
-## 05 · Brand Design Tokens
+## 04 · The n-Law Protocol
 
-Defined in `tailwind.config.ts`. **Never use raw hex. Always reference tokens.**
-
-```ts
-// tailwind.config.ts — Kinetic Palette · Sovereign Brand Manual v1.2.0
-colors: {
-  "action-gold":         "#FFD700",   // Primary Accent — Gold Indicator Node
-  "electric-cyan":       "#00D2FF",   // Core Brand — Operational Signal
-  "deep-navy-black":     "#010409",   // Canvas Foundation
-  "institutional-white": "#FFFFFF",   // Typographic Base
-  // Legacy aliases (backward compat only)
-  navy: "#002147",
-  gold: "#FFD700",
-  aqua: "#00D2FF",
-}
-```
-
-**Typography:** `Neo Sans Pro` → `font-institutional` (self-hosted, `/public/fonts/`)
-
----
-
-## 06 · Component Architecture
-
-### `RefinedLogo.tsx` — The Single Source of Truth
-
-```
-components/Branding/RefinedLogo.tsx
-```
-
-This is the **only** component authorised to render the INSPIRON TECH logotype. Do not inline SVG logo paths anywhere else. Always import `<RefinedLogo />`.
-
-### `GlobalHeader.tsx` + `TerminalDatapad.tsx`
-
-- `GlobalHeader` owns desktop navigation and the mobile hamburger button.
-- `TerminalDatapad` is the mobile drawer (85vw slide-in from left). It lives *inside* `GlobalHeader` — not in the layout.
-- `MobileCommandMenu.tsx` is **deprecated** — do not use, pending deletion.
-
-### Route Group `app/(main)/`
-
-All public routes use this group. The layout wraps every child with `<GlobalHeader />` + `<main className="pt-24">` + `<GlobalFooter />`.
-
----
-
-## 07 · Local Development
-
-```bash
-# 1. Clone
-git clone https://github.com/INSPIRONTECH/INSPIRON-TECH.git
-cd INSPIRON-TECH
-
-# 2. Install
-npm install
-
-# 3. Dev server
-npm run dev
-# → http://localhost:3000
-
-# 4. Build + start
-npm run build
-npm run start
-
-# 5. Lint
-npm run lint
-```
-
-> **Fonts:** Neo Sans Pro is self-hosted in `public/fonts/`. Ensure the files are present before running a production build.
-
----
-
-## 08 · Deployment
-
-Auto-deployed via **Vercel** on every push to `main`.
-
-| Environment | URL |
-|---|---|
-| Production | [inspiron.tech](https://inspiron.tech) |
-| Dev | `localhost:3000` |
-
-No environment variables required for baseline operation. API routes (if active) may require `.env.local` — see `app/api/` for specifics.
-
----
-
-## 09 · The n-Law Protocol
-
-The **n-Law** is INSPIRON TECH's operational and geometric constitution. Every design and engineering decision is measured against it. Full text: `docs/THE_n_LAW.md`.
+Full constitution: [`./THE_n_LAW.md`](./THE_n_LAW.md)
 
 | Law | Title | Principle |
 |---|---|---|
-| **01** | Zero Approximation | No manual entry without systematic audit. Discrepancy > 0.01% = re-verify. |
-| **02** | Pure Vectoring | Brand icon is SVG-only for institutional assets. No raster exports. |
-| **03** | No Silicone Solutions | Every implementation is a sovereign client asset. Zero vendor lock-in. |
-| **04** | Persistent Audit | Every automated workflow has a logging node. Root cause identifiable in < 120s. |
+| **01** | Zero Approximation | Systematic audit required. Discrepancy > **0.1%** triggers re-verification. |
+| **02** | Pure Vectoring | Sentry logo mark is SVG-only (`components/Branding/RefinedLogo.tsx`). |
+| **03** | No Silicon Solutions | Sovereign client ownership with zero vendor lock-in. |
+| **04** | Persistent Audit | Persistent logging node on every workflow (`< 120s` root-cause ID). |
 
-**Logo Geometry Lock:** `viewBox="0 0 358.846 350.3"` · Golden Dot anchored at `cx="321.346" cy="37.5" r="37.5"` · Vertical spine locked at `X = 321.346` · Tolerance `±0.001px`.
+**Geometry Lock:** `viewBox="0 0 358.846 350.3"` · Golden Dot `cx="321.346" cy="37.5" r="37.5"` · Vertical spine `X = 321.346` · Tolerance `±0.001px`.
 
 ---
 
-## 10 · Commit Protocol
+## 05 · Component & Asset Architecture
+
+- **`components/Branding/RefinedLogo.tsx`:** Single source of truth for the Sentry SVG icon & lockup.
+- **`components/Navigation/GlobalHeader.tsx` + `TerminalDatapad.tsx`:** Canonical desktop nav + mobile `85vw` slide-in drawer.
+- **`components/AquaOS/FcrDiagnosticConsole.tsx`:** Interactive bilingual (`EN` / `বাংলা`) deterministic FCR & feed-leak diagnostic.
+- **`public/fonts/`:** Self-hosted `NeoSansPro-*.woff` (8 weights/styles) and hyphenated `LiAdorNoirrit-*.ttf` (3 weights).
+
+---
+
+## 06 · Local Development
 
 ```bash
-# Format: type(scope): message
-feat(services):    # New feature on services page
-fix(mobile):       # Mobile layout fix
-fix(n-law):        # n-law page correction
-docs(readme):      # Documentation update
-chore(deps):       # Dependency update
-refactor(nav):     # Navigation refactor
+git clone https://github.com/INSPIRONTECH/INSPIRON-TECH.git
+cd INSPIRON-TECH
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # Production build
+npm run start    # Production server
+npm run lint     # Lint check
 ```
 
 ---
 
-## 11 · Contact
+## 07 · Contact
 
 | Channel | Detail |
 |---|---|
 | **WhatsApp** | [+880 1719-300849](https://wa.me/8801719300849) |
-| **Upwork** | [upwork.com/freelancers/cyberhasan](https://www.upwork.com/freelancers/~011085e2a7cde3f437) |
-| **Manager.io** | [manager.io/advisors](https://www.manager.io/advisors) |
-
----
+| **Email** | [hello@inspiron.tech](mailto:hello@inspiron.tech) |
+| **Manager.io Advisor** | [Advisor Profile](https://www.manager.io/advisors/profile?username=7478b418-50b1-70e2-549b-3a506372d7c0) |
 
 <div align="center">
 

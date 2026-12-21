@@ -1,164 +1,161 @@
-/**
- * INSPIRON TECH - Agro Case Study: Conclusive Evidence Report
- * Subject: Major Bangladesh Aquaculture Enterprise (BDT 100Cr+ Turnover)
- * Standard: 0.1% Error Tolerance
- */
-
 import React from 'react';
-import {
-    ShieldCheck, ArrowRight, Activity, Database,
-    BarChart3, Zap, Lock, ChevronRight, Globe,
-    Terminal, CheckCircle2, TrendingUp, Download, MessageSquare
-} from 'lucide-react';
+import { ShieldCheck, Activity, CheckCircle2, MessageSquare } from 'lucide-react';
 import Link from 'next/link';
 import { EvidenceSlider } from '@/components/ui/EvidenceSlider';
 import { RevenueDashboard } from '@/components/ui/RevenueDashboard';
 import { CaseStudyCard } from '@/components/ui/CaseStudyCard';
 
-export default function AgroCaseStudy() {
+export default function PrecisionAuditPage() {
     return (
-        <div className="min-h-screen bg-[#010409] text-white font-sans selection:bg-aqua selection:text-navy">
+        <div className="min-h-screen bg-deep-navy-black text-institutional-white font-institutional selection:bg-electric-cyan selection:text-deep-navy-black">
 
-            {/* 2. EXECUTIVE HERO */}
-            <section className="relative pt-32 pb-48 px-10 overflow-hidden">
-                <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_20%_20%,_rgba(0,255,255,0.05)_0%,_transparent_50%)]"></div>
+            {/* EXECUTIVE HERO */}
+            <section className="relative pt-32 pb-28 px-8 overflow-hidden">
+                <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_20%_20%,_rgba(0,210,255,0.06)_0%,_transparent_50%)]" />
                 <div className="max-w-5xl mx-auto relative z-10">
-                    <div className="inline-flex items-center gap-3 bg-white/5 border border-white/10 px-6 py-2 rounded-full mb-12">
-                        <ShieldCheck size={14} className="text-aqua" />
-                        <span className="text-[10px] font-black uppercase tracking-widest text-gray-300">Phase 04: Conclusive Evidence Handover</span>
+                    <div className="inline-flex items-center gap-3 bg-white/5 border border-white/10 px-6 py-2 rounded-full mb-10">
+                        <ShieldCheck size={14} className="text-electric-cyan" />
+                        <span className="text-[10px] font-black uppercase tracking-widest text-gray-300">
+                            Operational Evidence Vault · n-Law 01 (0.1% Tolerance)
+                        </span>
                     </div>
 
-                    <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.85] mb-12">
-                        The ৳22 Lakhs <br /> <span className="text-gold">Recovery.</span>
+                    <h1 className="text-5xl md:text-7xl font-black uppercase tracking-tighter leading-[0.9] mb-10">
+                        308.68 Metric Tons <br />
+                        <span className="text-action-gold">Δ 0.0 kg Variance.</span>
                     </h1>
 
-                    <div className="flex flex-col md:flex-row gap-12 items-start mb-16">
-                        <p className="max-w-xl text-2xl text-gray-400 leading-relaxed font-medium italic border-l-4 border-aqua pl-10">
-                            "We replaced fragmented spreadsheets for a BDT 100Cr+ aquaculture corporation with a custom logic migration engine. The result: absolute financial clarity."
+                    <div className="flex flex-col md:flex-row gap-10 items-start mb-10">
+                        <p className="max-w-xl text-xl text-gray-300 leading-relaxed font-light border-l-4 border-electric-cyan pl-8">
+                            &ldquo;I Don&apos;t Install Software. I Architect Logic. Live across 66 commercial pond cohorts,
+                            2,136.2 MT harvested, and 31,842+ verified double-entry records.&rdquo;
                         </p>
-                        <div className="bg-navy/40 p-10 rounded-[32px] border border-white/10 backdrop-blur-sm">
-                            <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-6">Strategic Impact</p>
-                            <div className="space-y-4">
-                                <div className="flex items-center gap-4">
-                                    <CheckCircle2 size={16} className="text-aqua" />
-                                    <span className="text-white font-bold text-sm tracking-tight">14,478 Transactions Verified</span>
+                        <div className="bg-[#0D1117] p-8 rounded-[28px] border border-white/10 backdrop-blur-sm shrink-0">
+                            <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-5">Verified Operational Proof</p>
+                            <div className="space-y-3">
+                                <div className="flex items-center gap-3">
+                                    <CheckCircle2 size={16} className="text-electric-cyan" />
+                                    <span className="text-white font-bold text-sm">31,842+ Verified Records</span>
                                 </div>
-                                <div className="flex items-center gap-4">
-                                    <CheckCircle2 size={16} className="text-aqua" />
-                                    <span className="text-white font-bold text-sm tracking-tight">Zero-Discrepancy Migration</span>
+                                <div className="flex items-center gap-3">
+                                    <CheckCircle2 size={16} className="text-electric-cyan" />
+                                    <span className="text-white font-bold text-sm">Account 5099 IN == OUT</span>
                                 </div>
-                                <div className="flex items-center gap-4">
-                                    <CheckCircle2 size={16} className="text-aqua" />
-                                    <span className="text-white font-bold text-sm tracking-tight">Real-Time COGS Tracking</span>
+                                <div className="flex items-center gap-3">
+                                    <CheckCircle2 size={16} className="text-electric-cyan" />
+                                    <span className="text-white font-bold text-sm">Suspense = ৳ 0.00</span>
                                 </div>
                             </div>
                         </div>
                     </div>
+
+                    <p className="text-xs text-gray-500">
+                        Real-time operational data from <strong className="text-gray-300">Nobin Agro Farm (Kaliakoir, Gazipur)</strong>,
+                        published with permission of MD <strong className="text-gray-300">Mr. S M Ehsanul Hoque Nobin</strong> (P&amp;L,
+                        capital &amp; banking withheld). Architected with Google <span className="text-electric-cyan">#Gemini</span> &amp; Anthropic <span className="text-action-gold">#Claude</span> frontier models.
+                    </p>
                 </div>
             </section>
 
-            {/* 3. HIGH-ALTITUDE DASHBOARD */}
+            {/* PRECISION TELEMETRY LEDGER */}
             <RevenueDashboard />
 
-            {/* 4. THE INTERACTIVE EVIDENCE ENGINE */}
-            <section className="py-40 bg-white/[0.01] border-y border-white/5 px-10 relative">
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-black border border-white/10 px-8 py-3 rounded-full text-[10px] font-black uppercase tracking-[0.5em] text-gray-500">
-                    Documented_Evidence_Scrubber
-                </div>
-
-                <div className="max-w-6xl mx-auto mb-20 text-center">
+            {/* INTERACTIVE EVIDENCE ENGINE */}
+            <section className="py-28 bg-white/[0.01] border-y border-white/5 px-8 relative">
+                <div className="max-w-6xl mx-auto mb-16 text-center">
                     <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-6">
-                        Scrub the <span className="text-aqua">Operational</span> Timeline.
+                        Scrub the <span className="text-electric-cyan">Operational</span> Proof.
                     </h2>
-                    <p className="text-gray-500 max-w-xl mx-auto text-sm font-medium">
-                        Walk through the exact phases of the mission, from chaotic data legacy to the final engineering handover.
+                    <p className="text-gray-400 max-w-xl mx-auto text-sm font-light">
+                        Verified biological and operational milestones from AquaOS V 6.0 live deployment.
                     </p>
                 </div>
 
                 <EvidenceSlider />
             </section>
 
-            {/* 5. INDUSTRIAL CASE STUDY: STEP GROUP */}
-            <section className="py-32 px-10">
+            {/* BEYOND AQUACULTURE */}
+            <section className="py-24 px-8">
                 <div className="max-w-6xl mx-auto">
-                    <div className="mb-16 text-center">
-                        <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-6">
-                            Beyond <span className="text-gold">Agro.</span>
+                    <div className="mb-14 text-center">
+                        <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-4">
+                            Beyond <span className="text-action-gold">Agro.</span>
                         </h2>
-                        <p className="text-gray-500 max-w-xl mx-auto text-sm font-medium">
-                            Our logic engines are sector-agnostic. From aquaculture to high-volume footwear manufacturing.
+                        <p className="text-gray-400 max-w-xl mx-auto text-sm font-light">
+                            Isomorphic cohort &amp; ledger logic across fisheries, hatcheries, poultry, and multi-entity manufacturing.
                         </p>
                     </div>
 
-                    <div className="grid md:grid-cols-2 gap-12">
+                    <div className="grid md:grid-cols-2 gap-10">
                         <CaseStudyCard
-                            subtitle="Manufacturing Sector"
-                            title="STEP Group Industries"
-                            description="Target Architecture: A complete digital transformation for a major footwear component manufacturer. Planned implementation of a custom Next.js ERP to handle production tracking, inventory management, and payroll for 500+ employees."
+                            subtitle="Biological Horizontal Expansion"
+                            title="HatcheryOS & PoultryOS"
+                            description="Isomorphic extension of AquaOS V 6.0 (<15% schema delta) engineered for commercial spawn/fry hatcheries and broiler/layer flock integrators (EPEF & vaccine withdrawal tracking)."
                             impactMetrics={[
-                                "Target: Real-time Production Tracking",
-                                "Target: Automated Payroll Processing",
-                                "Target: Inventory Waste Reduction",
-                                "Target: Manager.io Integration"
+                                "Cohort-Isolated Shed / Tank Cost Centers",
+                                "Account 5099 Zero-Sum Bird / Fry Transfer",
+                                "7-Day ABW / EPEF & Withdrawal Matrix",
+                                "100% Deterministic Ledger Execution"
                             ]}
-                            link="#"
-                            ctaText="View ERP Roadmap"
+                            link="/aquaos"
+                            ctaText="Explore AquaOS V 6.0"
                             status="Planned"
                         />
-                        <div className="p-10 rounded-[32px] border border-white/5 bg-white/[0.01] flex flex-col justify-center items-center text-center">
-                            <div className="mb-6 bg-aqua/10 p-4 rounded-full">
-                                <Activity className="text-aqua" size={32} />
+                        <div className="p-10 rounded-[32px] border border-white/10 bg-white/[0.02] flex flex-col justify-center items-center text-center">
+                            <div className="mb-6 bg-electric-cyan/10 p-4 rounded-full">
+                                <Activity className="text-electric-cyan" size={32} />
                             </div>
                             <h3 className="text-2xl font-black uppercase tracking-tighter mb-4 text-white">
-                                Your Data <br /> <span className="text-gray-600">Could Be Next.</span>
+                                Theory is Free. <br /> <span className="text-action-gold">Logic is Expensive.</span>
                             </h3>
-                            <p className="text-gray-500 text-sm mb-8 max-w-xs">
-                                We are currently accepting 1 new industrial client for Q1 2026.
+                            <p className="text-gray-400 text-sm mb-8 max-w-xs font-light">
+                                Book a confidential 48-Hour Forensic Pond &amp; Ledger X-Ray.
                             </p>
-                            <Link href="https://wa.me/8801719300849" className="bg-white/5 hover:bg-white/10 border border-white/10 text-white px-8 py-3 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all">
+                            <a
+                                href="https://wa.me/8801719300849"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-white/5 hover:bg-white/10 border border-electric-cyan/30 text-electric-cyan px-8 py-3 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all"
+                            >
                                 Schedule Briefing
-                            </Link>
+                            </a>
                         </div>
                     </div>
                 </div>
             </section>
 
-            {/* 6. TECHNICAL SPECS CALLOUT */}
-            <section className="py-32 px-10">
-                <div className="max-w-4xl mx-auto bg-gradient-to-br from-[#002147] to-[#010409] p-16 rounded-[48px] border border-aqua/10 relative overflow-hidden group">
-                    <div className="absolute -bottom-10 -right-10 w-64 h-64 bg-aqua/5 blur-[80px] group-hover:bg-aqua/10 transition-colors"></div>
-
-                    <div className="relative z-10 text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-12">
+            {/* CTA */}
+            <section className="py-20 px-8">
+                <div className="max-w-4xl mx-auto bg-gradient-to-br from-[#001B2E] to-[#010409] p-12 md:p-16 rounded-[40px] border border-electric-cyan/20">
+                    <div className="text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-10">
                         <div>
                             <h3 className="text-3xl md:text-4xl font-black uppercase tracking-tighter mb-4 leading-tight">
-                                Ready for <br /> <span className="text-aqua">Zero-Error</span> Operations?
+                                Ready for <br /> <span className="text-electric-cyan">Zero-Variance</span> Operations?
                             </h3>
-                            <p className="text-gray-400 text-sm font-medium max-w-sm">
-                                Apply the same n-Law logic to your industrial or aquaculture operations for verified capital recovery.
+                            <p className="text-gray-400 text-sm font-light max-w-sm">
+                                Apply n-Law precision logic to your commercial fishery, hatchery, or multi-entity operation.
                             </p>
                         </div>
 
-                        <div className="flex flex-col gap-4">
-                            <a href="https://wa.me/8801719300849" target="_blank" className="bg-white text-navy px-10 py-5 rounded-full font-black uppercase text-[11px] tracking-[0.2em] hover:bg-aqua transition-all shadow-[0_20px_40px_rgba(0,0,0,0.4)] flex items-center justify-center gap-3">
-                                Start Audit <MessageSquare size={16} />
+                        <div className="flex flex-col gap-3">
+                            <a
+                                href="https://wa.me/8801719300849"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-action-gold text-deep-navy-black px-8 py-4 rounded-full font-black uppercase text-[11px] tracking-[0.2em] hover:bg-action-gold-light transition-all flex items-center justify-center gap-3 whitespace-nowrap"
+                            >
+                                Start Forensic Audit <MessageSquare size={16} />
                             </a>
-                            <Link href="https://brand.inspiron.tech" target="_blank" className="border border-white/10 px-10 py-5 rounded-full font-black uppercase text-[10px] tracking-[0.2em] hover:bg-white/5 transition-all text-center">
-                                Download System Specs
+                            <Link
+                                href="/n-law"
+                                className="border border-white/15 px-8 py-4 rounded-full font-black uppercase text-[10px] tracking-[0.2em] hover:bg-white/5 transition-all text-center whitespace-nowrap"
+                            >
+                                Read n-Law Specs
                             </Link>
                         </div>
                     </div>
                 </div>
             </section>
-
-            {/* 6. INSTITUTIONAL FOOTER */}
-            <footer className="py-20 text-center opacity-30 border-t border-white/5 px-10">
-                <div className="flex justify-center gap-12 mb-10 text-[9px] font-black uppercase tracking-[0.5em] text-gray-500">
-                    <span>Verified IP</span>
-                    <span>n-Law Protocol</span>
-                    <span>Dhaka Node 2026</span>
-                </div>
-                <p className="text-[10px] text-gray-600 font-black uppercase tracking-[1em]">MD ABU HASAN | OP-MISSION-CONTROL</p>
-            </footer>
         </div>
     );
 }

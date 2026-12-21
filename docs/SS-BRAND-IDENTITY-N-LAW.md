@@ -1,58 +1,39 @@
-# 📐 THE n-LAW: THE MATHEMATICAL CONSTITUTION OF INSPIRON TECH
-**Architect:** MD ABU HASAN
-**Status:** NON-NEGOTIABLE
-**Version:** 1.0 (Geometric & Operational)
+# 📐 THE n-LAW — BRAND IDENTITY & GEOMETRY SPECIFICATION
 
-> **"Brand Authority is governed by GEOMETRY, rather than APPROXIMATION."**
+**Architect:** MD ABU HASAN  
+**Canonical Constitution:** [`../THE_n_LAW.md`](../THE_n_LAW.md) (`v2026.2`)  
+**Status:** NON-NEGOTIABLE
+
+> **"Brand Authority is governed by GEOMETRY, rather than APPROXIMATION."**  
 > — MD ABU HASAN
 
 ---
 
-## 1. 📐 THE GEOMETRIC SPECIFICATIONS
-The n-Law mandates a **Fixed Coordinate System** for all visual assets to maintain **0.0% Geometric Drift**.
+## 1. Geometric Specifications
 
-### A. THE HEIGHT MANDATE (1:1 RATIO)
-The vertical x-height of the lowercase **"n"** in the `inspiron` wordmark must be **mathematically equal** to the height of the **Internal Loop** of the Ribbon Icon. Equality is absolute.
+Fixed coordinate system: `viewBox="0 0 358.846 350.3"` · Tolerance: `±0.001px`.
 
-### B. THE SPACING CONSTANT (20% GAP)
-The horizontal clearance between the Icon and the Wordmark is strictly locked at **20% of the Total Icon Width**. This "Silence" is as important as the pixels.
-
-### C. THE SPARK DOT (45° ALIGNMENT)
-The Precision Gold Dot is positioned at an exact **45-degree angle** relative to the top-right terminal of the Ribbon Component. It represents the "Spark" of logic.
-
-### D. THE BASELINE LOCK
-The wordmark baseline must align perfectly with the **8px Grid Baseline** of the Icon Component.
+- **1:1 Height Mandate:** Lowercase **"n"** x-height matches the Ribbon Icon's internal loop height.
+- **20% Spacing Constant:** Horizontal gap between Sentry Icon and `inspiron TECH` wordmark is locked to 20% of rendered icon width (`8px` at `40px`).
+- **45° Spark Dot:** Golden Dot locked at `cx="321.346" cy="37.5" r="37.5"` along vertical spine `X = 321.346`.
+- **Canonical Typography:** `'Neo Sans Pro'` (self-hosted `.woff`) + `'Li Ador Noirrit'` (self-hosted hyphenated `.ttf` only).
 
 ---
 
-## 2. 🎨 VISUAL DNA (The Sovereign Palette / Sentry Protocol)
-*   **OXFORD BLUE (#002147):** *The Foundation.* Symbolizes Depth, Trust, and the 14-Year Strategic Archive.
-*   **ELECTRIC CYAN (#00D2FF):** *The Technical Authority.* Replaces generic aqua with a distinct institutional signature.
-*   **PRECISION GOLD (#FFD700):** *The ROI Node.* Represents the "TECH" suffix. Tolerance: 0.0% (No #FC0 allowed).
-*   **DARK-BG (#010409):** *The Operational Depth.* Mandatory background for high-contrast dashboard environments.
+## 2. Canonical Palette (Kinetic Tokens)
+
+- **Deep Navy Black (`#010409`):** Canvas foundation (`bg-deep-navy-black`).
+- **Electric Cyan (`#00D2FF`):** Operational signal (`electric-cyan`).
+- **Precision Gold (`#FFD700`):** Primary accent & ROI node (`action-gold`).
+- **Institutional White (`#FFFFFF`):** Typographic base (`institutional-white`).
 
 ---
 
-## 3. ⚔️ THE FOUR OPERATIONAL RULES
-These rules enforce the n-Law across all Technical and Business Operations.
+## 3. Four Canonical Operational Rules
 
-### RULE 01: ZERO APPROXIMATION
-*   **Mandate:** No data entry or architectural design is permitted without a secondary systematic audit.
-*   **Tolerance:** Fixed at **0.1%**.
-
-### RULE 02: PURE VECTORING
-*   **Mandate:** Brand assets must remain in **SVG Format**.
-*   **Violation:** Rasterization (JPEG/PNG) is a violation of geometric integrity.
-
-### RULE 03: NO SILICONE SOLUTIONS
-*   **Mandate:** We reject subscription-based dependency. Every implementation must be a **SOVEREIGN ASSET** owned by the client, built on open-source foundations with zero vendor lock-in.
-*   **Principle:** Consumption is weakness; Creation is strength.
-
-### RULE 04: PERSISTENT AUDIT
-*   **Mandate:** Every workflow must include a persistent logging node.
-*   **Standard:** Root-cause identification in **< 120 Seconds**.
-
----
+1. **Rule 01 — Zero Approximation:** Systematic audit enforcement; fixed **0.1%** error tolerance.
+2. **Rule 02 — Pure Vectoring:** SVG-only logo mark sourced from `components/Branding/RefinedLogo.tsx`.
+3. **Rule 03 — No Silicon Solutions:** Sovereign client-owned architectures with zero vendor lock-in.
+4. **Rule 04 — Persistent Audit:** Persistent logging nodes enabling root-cause identification in **< 120 seconds**.
 
 *Verified by the laws of Geometry & Logic.*
-*Commit: 340f4f7 -> n-Law Integration.*

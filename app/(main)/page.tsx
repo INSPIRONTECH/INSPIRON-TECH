@@ -73,7 +73,7 @@ export default function LandingPage() {
                     <div className="flex flex-wrap justify-center gap-4">
                         {[
                             'Cattle/Goat Farms (Saad Sayeed Agro)',
-                            '30-Pond Aquaculture (Nobin Agro, Gazipur)',
+                            '66-Cohort Aquaculture (Nobin Agro Farm, Gazipur — AquaOS V 6.0)',
                             'Footwear Manufacturing (Step Shoe Last — First Plastic Shoe Last Manufacturer in Bangladesh)',
                             'Adhesives & Shoe Lasts',
                             'Garments Trims & Labels (SML Subcontractors)',
@@ -103,9 +103,8 @@ export default function LandingPage() {
 
             {/* OUR PRODUCTS ─────────────────────────────────────────────── */}
             {/*
-             * Opus doctrine: "a product with its own brand deserves its own home.
-             * Link to it prominently from inspiron.tech."
-             * Frame: LIS is live, ecosystem is the direction — not the claim.
+             * Product Sovereignty Rule: a product with its own brand deserves its own home.
+             * Link to it prominently from inspiron.tech.
              */}
             <section className="py-24 px-5 md:px-8 border-t border-white/5">
                 <div className="max-w-6xl mx-auto">
@@ -116,13 +115,76 @@ export default function LandingPage() {
                         Our Products
                     </h2>
 
-                    {/* HEALTHCARE INSPIRON LIS — single flagship card */}
-                    <div className="max-w-3xl mx-auto">
+                    <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                        {/* AQUAOS V 6.0 — flagship biological ERP card */}
+                        <Link
+                            href="/aquaos"
+                            className="group flex flex-col justify-between p-10 md:p-12 rounded-[40px] border border-electric-cyan/25 hover:border-action-gold/60 transition-all duration-300 bg-gradient-to-br from-[#001B2E]/90 to-[#010409]"
+                        >
+                            <div>
+                                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-8">
+                                    <div>
+                                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full mb-4 text-[9px] font-black uppercase tracking-[0.18em] border border-action-gold/35 bg-action-gold/10 text-action-gold">
+                                            <span className="w-1.5 h-1.5 rounded-full animate-pulse bg-action-gold" />
+                                            Live In Production · V 6.0
+                                        </div>
+                                        <h3 className="font-institutional text-2xl md:text-3xl font-bold uppercase tracking-tight mb-2 text-electric-cyan">
+                                            AquaOS V 6.0
+                                        </h3>
+                                        <p className="text-sm font-bold uppercase tracking-widest text-white/40">
+                                            Commercial Aquaculture Operational Intelligence
+                                        </p>
+                                    </div>
+                                    <span className="shrink-0 self-start text-[11px] font-bold uppercase tracking-widest text-action-gold">
+                                        Explore V 6.0 →
+                                    </span>
+                                </div>
+
+                                <p className="text-gray-300 text-sm leading-relaxed font-light mb-5">
+                                    <strong className="text-institutional-white">Theory is Free. Logic is Expensive.</strong>{' '}
+                                    Compiles 3-stage biological mass conservation directly inside double-entry accounting
+                                    across 66 commercial pond cohorts, 7 farm sites, and 18 fish species — zero spreadsheet glue,
+                                    zero runtime AI token tax.
+                                </p>
+                                <p className="text-gray-400 text-sm leading-relaxed font-light mb-8">
+                                    Real-time telemetry from <strong className="text-institutional-white">Nobin Agro Farm, Gazipur</strong>{' '}
+                                    (<strong className="text-action-gold">2,136.2 MT harvested</strong> · <strong className="text-electric-cyan">308.68 MT 5099 balanced Δ 0.0 kg</strong>)
+                                    published with MD Mr. S M Ehsanul Hoque Nobin&apos;s permission (P&amp;L, capital &amp; banking withheld).
+                                </p>
+
+                                <div className="grid grid-cols-2 gap-3 mb-8">
+                                    {[
+                                        { label: '5099 Zero-Sum\nMass Balance', cls: 'text-electric-cyan border-electric-cyan/25 bg-electric-cyan/5' },
+                                        { label: '5-Category KG/Dec\nLoad & BIO-03', cls: 'text-action-gold border-action-gold/25 bg-action-gold/5' },
+                                        { label: '1-Click Tilapia\nA4 Print Book', cls: 'text-electric-cyan border-electric-cyan/25 bg-electric-cyan/5' },
+                                        { label: '#Gemini + #Claude\nArchitected*', cls: 'text-action-gold border-action-gold/25 bg-action-gold/5' },
+                                    ].map((m, i) => (
+                                        <div key={i} className={`p-4 rounded-2xl text-center border ${m.cls}`}>
+                                            <p className="text-[10px] font-bold uppercase tracking-wider leading-tight whitespace-pre-line">
+                                                {m.label}
+                                            </p>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+
+                            <div>
+                                <p className="text-[10px] text-gray-500 mb-5">
+                                    * Researched with Google&apos;s #Gemini and Anthropic&apos;s #Claude frontier models; runs 100% deterministic ledger code in production.
+                                </p>
+                                <div className="flex items-center gap-2 text-[11px] font-black uppercase tracking-widest text-electric-cyan">
+                                    inspiron.tech/aquaos · Free FCR Diagnostic
+                                    <span className="group-hover:translate-x-1 transition-transform">→</span>
+                                </div>
+                            </div>
+                        </Link>
+
+                        {/* HEALTHCARE INSPIRON LIS — flagship card (kept intact) */}
                         <a
                             href="https://healthcare.inspiron.tech"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="group block p-10 md:p-12 rounded-[40px] border border-[#2DD4BF]/20 hover:border-[#2DD4BF]/50 transition-all duration-300"
+                            className="group flex flex-col justify-between p-10 md:p-12 rounded-[40px] border border-[#2DD4BF]/20 hover:border-[#2DD4BF]/50 transition-all duration-300"
                             style={{
                                 background: 'linear-gradient(135deg, rgba(45,212,191,0.06) 0%, rgba(4,47,46,0.15) 100%)',
                             }}
@@ -227,7 +289,7 @@ export default function LandingPage() {
                         Manager.io discovered inside X-Press Technologies — ISP billing reconciliation breaking between customers and payment gateways. Took responsibility for Accounts, learned Mushak compliance hands-on, never looked back.
                         <br /><br />
                         Cattle/goat farms like <strong>Saad Sayeed Agro</strong>.
-                        30-pond aquaculture — <strong>Nobin Agro, Gazipur</strong>.
+                        66-cohort aquaculture — <strong>Nobin Agro Farm, Gazipur (AquaOS V 6.0)</strong>.
                         <strong>Step Shoe Last</strong>: first plastic shoe last manufacturer in Bangladesh — architected from 4 years inside.
                         <strong>HEALTHCARE INSPIRON</strong>: 6 years running IVD medical distribution.
                         <br /><br />

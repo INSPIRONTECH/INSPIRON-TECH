@@ -40,6 +40,15 @@ export const GlobalHeader = () => {
                             </Link>
                         ))}
 
+                        {/* AQUAOS V6 — flagship product link */}
+                        <Link
+                            href="/aquaos"
+                            className="font-institutional text-[11px] font-bold uppercase tracking-widest text-action-gold border-b border-action-gold/35 pb-[1px] hover:text-institutional-white transition-colors"
+                            title="AquaOS V 6.0 — Commercial Aquaculture Operational Intelligence"
+                        >
+                            AquaOS V6
+                        </Link>
+
                         {/* HEALTHCARE INSPIRON — flagship product link, visually distinct */}
                         <a
                             href="https://healthcare.inspiron.tech"

@@ -35,6 +35,7 @@ const navTree: NavGroup[] = [
     {
         label: '[+] PRODUCTS',
         children: [
+            { href: '/aquaos', label: '/aquaos-v6 ★' },
             { href: 'https://healthcare.inspiron.tech', label: '/healthcare-lis ↗', external: true },
         ],
     },
@@ -175,7 +176,7 @@ export const TerminalDatapad = ({
                                 ▶ INITIATE CONSULTATION
                             </a>
                             <p className="text-center text-white/20 text-[8px] tracking-widest mt-3 font-mono">
-                                INSPIRON.TECH · BASIS REG · TRADE-DSCC-0045632025
+                                INSPIRON.TECH · META TECH PROVIDER · TRADE-DSCC-0045632025
                             </p>
                         </div>
                     </motion.div>

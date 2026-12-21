@@ -28,7 +28,7 @@ export default function ServicesPage() {
                         {[
                             { icon: Cloud, title: 'Cloud/Server Deployment', desc: 'Unlimited users/businesses. NBR-compliant Mushak 6.3. Mobile access. Self-hosted or Cloud Edition.' },
                             { icon: Users, title: 'COA + Workflow Design', desc: '10-20hr discovery. Custom chart of accounts. Bangladesh business logic mapping for complex entities.' },
-                            { icon: FileSpreadsheet, title: 'Tally/Excel Migration', desc: 'Zero data loss (500+ migrations). Parallel run + validation. Move from legacy systems to Manager.io.' },
+                            { icon: FileSpreadsheet, title: 'Tally/Excel Migration', desc: 'Zero data loss (100+ migrations). Parallel run + validation. Move from legacy systems to Manager.io.' },
                             { icon: ShieldCheck, title: 'NBR/VAT Automation', desc: 'Mushak 6.3/9.1 forms. Multi-currency exports. Audit-ready reporting built into your workflow.' },
                             { icon: FileBarChart, title: 'Custom Dashboards', desc: 'ANY data visualized. Real-time KPIs. Next.js/Vercel integrations for advanced analytics.' },
                             { icon: GraduationCap, title: 'Bilingual Training', desc: 'Bengali/English. Foundation 15K / Pro 35K / Expert 60K. Your team becomes self-sufficient in 2 weeks.' }
@@ -56,7 +56,7 @@ export default function ServicesPage() {
                             { title: "GP/bKash Distributor (Progoti Agency)", desc: "1000s of daily micro-transactions, agent commissions, slim margins tracked per card across an entire division." },
                             { title: "4-Company Footwear Group (STEP)", desc: "Internal supply chain where shoe lasts + adhesives are consumed in manufacturing, requiring inter-company billing and consolidated P&L." },
                             { title: "1st Class Govt Contractor (BAUS)", desc: "Project-based job costing for eGP/LTM tenders, tracking retention billing, mobilization advances, and multi-site BOQ execution." },
-                            { title: "30-Pond Aquaculture", desc: "Batch profitability per pond, feed cost allocation, lease amortization, and mortality tracking." },
+                            { title: "66-Cohort Commercial Aquaculture (AquaOS V 6.0)", desc: "3-stage biological mass conservation (Account 5099 IN == OUT), 5-category KG/Dec carrying load, 7-depot feed auto-routing, 11-category medicine matrix, BIO-03 mortality & A1–A10 Pond Hero vouchers." },
                             { title: "IVD Medical Importer (HEALTHCARE INSPIRON)", desc: "Warranty/calibration service revenue, lot-controlled reagent inventory, and institutional credit billing." },
                             { title: "Garments Trims & Labels (SML Subcontractors)", desc: "Job-order costing per buyer order (paper/ink/plates), wastage % tracking, per-job profitability, and consolidated billing to RMG buyers." }
                         ].map((item, idx) => (

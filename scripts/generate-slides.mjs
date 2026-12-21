@@ -20,12 +20,14 @@ if (!fs.existsSync(OUT_DIR)) {
   
   const page = await browser.newPage();
 
-  console.log('Navigating to http://localhost:3000/case-studies/nobin-agro ...');
+  const PORT = process.env.PORT || '3000';
+  const TARGET_URL = `http://localhost:${PORT}/case-studies/nobin-agro`;
+  console.log(`Navigating to ${TARGET_URL} ...`);
   // Make sure your Next.js server is running!
   try {
-    await page.goto('http://localhost:3001/case-studies/nobin-agro', { waitUntil: 'networkidle0', timeout: 30000 });
+    await page.goto(TARGET_URL, { waitUntil: 'networkidle0', timeout: 30000 });
   } catch (err) {
-    console.error('Failed to load page. Is the Next.js dev server running on port 3001?');
+    console.error(`Failed to load page. Is the Next.js server running on port ${PORT}?`);
     process.exit(1);
   }
 

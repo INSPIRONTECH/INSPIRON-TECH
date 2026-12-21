@@ -7,3 +7,5 @@ build
 .vercel
 
 tsconfig.tsbuildinfo
+build_log.txt
+*.log

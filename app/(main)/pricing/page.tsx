@@ -55,6 +55,42 @@ export default function PricingPage() {
                 </div>
             </section>
 
+            {/* ── SOVEREIGN INDUSTRY OS BANNER ────────────────────────── */}
+            <section className="py-16 px-8 border-b border-white/5 bg-gradient-to-br from-[#001B2E]/60 to-[#010409]">
+                <div className="max-w-6xl mx-auto rounded-[32px] border border-action-gold/35 bg-[#0D1117]/80 p-8 md:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-action-gold">
+                            Theory is Free · Logic is Expensive
+                        </p>
+                        <h2 className="font-institutional text-2xl md:text-4xl font-medium uppercase tracking-tight text-institutional-white">
+                            Sovereign Industry Systems: <span className="text-electric-cyan">AquaOS V 6.0</span>
+                        </h2>
+                        <p className="text-sm text-gray-300 font-light leading-relaxed">
+                            Commercial aquaculture (<strong className="text-institutional-white">AquaOS V 6.0</strong>),
+                            hatcheries (<strong className="text-institutional-white">HatcheryOS</strong>), broiler/layer
+                            integrators (<strong className="text-institutional-white">PoultryOS</strong>), and multi-entity
+                            manufacturing groups are <strong className="text-action-gold">custom-scoped</strong> — never
+                            priced like ৳15,000/mo small-trading retainers below. Every engagement begins with a
+                            confidential <strong className="text-institutional-white">48-Hour Forensic Pond &amp; Ledger X-Ray</strong>.
+                        </p>
+                    </div>
+                    <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+                        <Link
+                            href="/aquaos#fcr-diagnostic"
+                            className="gold-racer haptic-button px-6 py-4 rounded-xl text-xs font-black uppercase tracking-widest text-center whitespace-nowrap"
+                        >
+                            Run FCR Diagnostic →
+                        </Link>
+                        <a
+                            href="https://wa.me/8801719300849?text=I'd%20like%20to%20request%20a%2048-Hr%20Forensic%20Pond%20%26%20Ledger%20X-Ray."
+                            className="border border-electric-cyan/45 text-electric-cyan px-6 py-4 rounded-xl text-xs font-black uppercase tracking-widest text-center hover:bg-electric-cyan/10 transition whitespace-nowrap"
+                        >
+                            Book X-Ray
+                        </a>
+                    </div>
+                </div>
+            </section>
+
             {/* ── PRICING TIERS ─────────────────────────────────────────── */}
             <section className="py-24 px-8">
                 <div className="max-w-6xl mx-auto">

@@ -160,11 +160,8 @@ body {
   font-weight: 700;
 }
 
-/* LI ADOR NOIRRIT — BD script font for Healthcare Inspiron bilingual assets
-   SOURCE: SECTOR-BRAVO-OPERATIONS/INSPIRON-SUITE/tax-suite/bd-compliance/fonts/
-   DEPLOYMENT: Copy the 3 TTF files to public/fonts/ before pushing to Vercel.
-     cp INSPIRON-SUITE/tax-suite/bd-compliance/fonts/LiAdorNoirrit-*.ttf INSPIRON-TECH/public/fonts/
-   LOCAL DEV: Works immediately once files are in public/fonts/.
+/* LI ADOR NOIRRIT — Canonical Bengali script font for bilingual assets.
+   Self-hosted in public/fonts/ (hyphenated filenames only).
    DO NOT substitute Noto Sans Bengali — Li Ador Noirrit only (brand doctrine). */
 @font-face {
   font-family: 'Li Ador Noirrit';
